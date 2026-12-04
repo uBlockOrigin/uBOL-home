@@ -46,7 +46,7 @@ const $hasRegexes$ = false;
 const todo = new Set();
 
 if ( $hasHostnames$ ) {
-    const scriptletHostnames = /* 71 */ ["netq.me","dodz.pro","mudah.my","01ntn.top","123av.com","doroni.me","kiryuu.id","kuyhaa.me","91porn.com","dicrotin.*","igodesu.tv","indobo.com","kiryuu.org","kiryuu02.*","lk21semi.*","nimegami.*","njavtv.com","nokephub.*","sukasex.tv","tutwuri.id","anichin.moe","anichin.top","bokeptod.in","i-jav.space","kingbokep.*","moenime.com","pemersatu.*","semprot.com","sukasex.net","westmanga.*","5.253.86.213","animekompi.*","asalunik.com","brobokep.org","jenismac.com","kimcilonly.*","kiryuu01.com","okepindo.com","simontokx.tv","ainzscans.net","bokepindo69.*","cosmicscans.*","crotpedia.net","kimcilonly.de","moutogami.com","moviekhhd.biz","streamget.win","3gpterbaru.com","info.vebma.com","kawanfilm21.co","193.142.147.230","bokepindo24.com","doujin.desu.xxx","kingbokep.media","komikcast02.com","komikdewasa.art","ngicstream.site","videyindo.space","bokepindo69.live","indoporntube.com","info-menarik.net","jurnalistekno.id","tantecentil.fans","websitebokep.com","02.cosmicscans.to","luciferdonghua.in","bahasteknologi.com","thejakartapost.com","tv1.lk21official.*","gudangmovies21.chat","kisahterlarang.site"];
+    const scriptletHostnames = /* 72 */ ["netq.me","dodz.pro","mudah.my","01ntn.top","123av.com","doroni.me","kiryuu.id","kuyhaa.me","91porn.com","dicrotin.*","igodesu.tv","indobo.com","kiryuu.org","kiryuu02.*","lk21semi.*","nimegami.*","njavtv.com","nokephub.*","sukasex.tv","tutwuri.id","anichin.moe","anichin.top","bokeptod.in","i-jav.space","kingbokep.*","madouqu.com","moenime.com","pemersatu.*","semprot.com","sukasex.net","westmanga.*","5.253.86.213","animekompi.*","asalunik.com","brobokep.org","jenismac.com","kimcilonly.*","kiryuu01.com","okepindo.com","simontokx.tv","ainzscans.net","bokepindo69.*","cosmicscans.*","crotpedia.net","kimcilonly.de","moutogami.com","moviekhhd.biz","streamget.win","3gpterbaru.com","info.vebma.com","kawanfilm21.co","193.142.147.230","bokepindo24.com","doujin.desu.xxx","kingbokep.media","komikcast02.com","komikdewasa.art","ngicstream.site","videyindo.space","bokepindo69.live","indoporntube.com","info-menarik.net","jurnalistekno.id","tantecentil.fans","websitebokep.com","02.cosmicscans.to","luciferdonghua.in","bahasteknologi.com","thejakartapost.com","tv1.lk21official.*","gudangmovies21.chat","kisahterlarang.site"];
     const collectArglistRefIndices = (out, hn, r) => {
         let l = 0, i = 0, d = 0;
         let candidate = '';
@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 71 */ ["20,25","27,29","18","9","27","8","27","7","9","2","27","27","27","27","6","27","27","2","27","22","27","27","27","16","4,27","21","16","1","27","27","24","3","23","27","17,24","27","27","9","15,27","24","27","27","28","27","13","26","27","14","10","27","24","9","30","27","27","12","27","27,32","27","5,27","31","22,27","27","11","9","9","17","19","27","2","27"];
+        const arglistRefs = /* 72 */ ["20,25","27,34","18","9","27","8","27","7","9","2","27","27","27","27","6","27","27","2","27","22","27","27","27","16","4,27","30,33","21","16","1","27","27","24","3","23","27","17,24","27","27","9","15,27","24","27","27","32","27","13","26","27","14","10","27","24","9","29","27","27","12","27","27,28","27","5,27","31","22,27","27","11","9","9","17","19","27","2","27"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,8 +123,8 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 33 */ ["","12,0,1","17,2","32,3","12,4","12,5,6","12,7","12,8,9","12,10,11,12","22","22,13,14","22,13,15","22,13,16","22,17,18","17,19","17,20","32,21","26","15,22","15,6","15,23","15,24","13,25","38","37,26","14,27","14,28,29","10","37,30","11,31,32","22,33","32,34","22,13,35"];
-    const args = /* 36 */ ["Math.random","arv_24","SGPB_POPUP_PARAMS","MutationObserver","checkAdsStatus","document.querySelector","adsbygoogle","chp_ads_blocker_detector","document.addEventListener","window.open","getComputedStyle","","cpm","click","linkOpened","player.seeking","tampilkanUrl","load","/adblock/i","LieDetector","ujiPopups","document.body.innerHTML","ads.google.com","clarity.ms","trafficbass.com","googlesyndication","/chp_?ad/","console","location.href","3000","ads","bait_b3j4hu231","true","contextmenu","ai_front","popMagic"];
+    const arglists = /* 35 */ ["","12,0,1","17,2","32,3","12,4","12,5,6","12,7","12,8,9","12,10,11,12","22","22,13,14","22,13,15","22,13,16","22,17,18","17,19","17,20","32,21","26","15,22","15,6","15,23","15,24","13,25","38","37,26","14,27","14,28,29","10","22,13,30","22,31","32,32","32,33","37,34","18,35,36,37","11,38,39"];
+    const args = /* 40 */ ["Math.random","arv_24","SGPB_POPUP_PARAMS","MutationObserver","checkAdsStatus","document.querySelector","adsbygoogle","chp_ads_blocker_detector","document.addEventListener","window.open","getComputedStyle","","cpm","click","linkOpened","player.seeking","tampilkanUrl","load","/adblock/i","LieDetector","ujiPopups","document.body.innerHTML","ads.google.com","clarity.ms","trafficbass.com","googlesyndication","/chp_?ad/","console","location.href","3000","popMagic","contextmenu","HTMLAnchorElement.prototype.target","ai_front","ads","target",".pagination a","end stay","bait_b3j4hu231","true"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
         if ( ref < 0 ) { continue; }
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("53fcf4d2-49bb-4393-a71d-8b50f97f973d");
+})("6490c315-5e70-48b3-894c-1d146e2d3093");
 
 void 0;

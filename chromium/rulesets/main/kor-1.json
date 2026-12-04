@@ -12,7 +12,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"/gnetwork/adforus."},"id":11,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/studio_backend/adforus."},"id":12,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/data/banner.json?"},"id":13,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"thirdParty","requestDomains":["33across.com","360yield.com","acrosspf.com","adguru.kr","adhooah.com","adnxs.com","adop.cc","adskeeper.com","aedi.ai","authanalysis.com","casalemedia.com","criteo.com","digitalcamp.co.kr","impactify.io","keywordsconnect.com","kiesta.net","lijit.com","marketingking.co.kr","middlepoint.co.kr","mobon.net","mrep.kr","nhnace.com","nitropay.com","onepx.kr","openx.net","planmix.co.kr","priel.co.kr","pubmatic.com","quantserve.com","rubiconproject.com","smartadserver.com","stax.kr","tadapi.info","tenping.kr","thetopic.co.kr","widerplanet.com"]},"id":14,"priority":10},
+{"action":{"type":"block"},"condition":{"domainType":"thirdParty","requestDomains":["33across.com","360yield.com","acrosspf.com","adguru.kr","adhooah.com","adnxs.com","adop.cc","adskeeper.com","aedi.ai","authanalysis.com","casalemedia.com","criteo.com","digitalcamp.co.kr","elementunit.com","impactify.io","keywordsconnect.com","kiesta.net","lijit.com","marketingking.co.kr","middlepoint.co.kr","mobon.net","mrep.kr","nhnace.com","nitropay.com","onepx.kr","openx.net","planmix.co.kr","priel.co.kr","pubmatic.com","quantserve.com","rubiconproject.com","smartadserver.com","stax.kr","tadapi.info","tenping.kr","thetopic.co.kr","widerplanet.com"]},"id":14,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||cdn.lol.ps/assets/img/bg-skins/"},"id":15,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||firebasestorage.googleapis.com/v0/b/kimchi-premium.appspot.com/o/banner-imgs"},"id":16,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||cdn.theddari.com/banner/"},"id":17,"priority":10},
@@ -988,5 +988,10 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||deeplol.gg/images/ad/"},"id":987,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||tvwiki*.net/data/banner/"},"id":988,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||webtoonguide.com/api-v2/ad-"},"id":989,"priority":10},
-{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||kotbc2.com/storage/banners/"},"id":990,"priority":10}
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||kotbc2.com/storage/banners/"},"id":990,"priority":10},
+{"action":{"type":"block"},"condition":{"requestDomains":["mymuse.chat"],"resourceTypes":["sub_frame"]},"id":991,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||danawa.com/api/ad/"},"id":992,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||kr.object.ncloudstorage.com/real-spotv-private/banner/"},"id":993,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||ppomppu.co.kr/zboard/data3/banner/"},"id":994,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||ilbe.com/dealcard"},"id":995,"priority":10}
 ]

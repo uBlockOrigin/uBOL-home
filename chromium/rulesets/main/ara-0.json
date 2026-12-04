@@ -27,6 +27,7 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["ma3hd.net"],"requestDomains":["ma3hd.net"],"resourceTypes":["sub_frame"]},"id":26,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["hsoub.com"],"requestDomains":["ads.hsoub.com"]},"id":27,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["sogarab.com"],"resourceTypes":["script","stylesheet"],"urlFilter":"||sogarab.com/ads/js/"},"id":28,"priority":30},
+{"action":{"type":"block"},"condition":{"urlFilter":"||yalla-max.com/glk.php"},"id":29,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["brstej.com"],"requestDomains":["fonts.googleapis.com"],"resourceTypes":["stylesheet"]},"id":30,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["fel3arda.com"],"requestDomains":["vjs.zencdn.net"],"resourceTypes":["script","stylesheet"]},"id":31,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["faselhds.care"],"resourceTypes":["script"],"urlFilter":"||cdn.jwplayer.com/libraries/"},"id":32,"priority":30},

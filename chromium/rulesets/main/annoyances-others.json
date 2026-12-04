@@ -434,5 +434,6 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||eowf.alc.co.jp/content/js/popup_control.js"},"id":433,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||equalexchange.coop/apps/theme-core/p/api/check-ip"},"id":434,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||catbox.moe/*/pic.js"},"id":435,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||browserling.com/js/sale.js"},"id":436,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||browserling.com/js/sale.js"},"id":436,"priority":10},
+{"action":{"type":"allow"},"condition":{"initiatorDomains":["kotobukiya-us.com"],"resourceTypes":["script"],"urlFilter":"||cdn.506.io/eg/script.js"},"id":437,"priority":30}
 ]

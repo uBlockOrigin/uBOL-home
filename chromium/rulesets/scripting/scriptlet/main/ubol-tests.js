@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 10 */ ["","11,0,1","14,2","11,3,1","9,4,5,6","56,4,5,6","6,7,8","41,9,10","12,11,12","12,11,13"];
+    const arglists = /* 10 */ ["","11,0,1","14,2","11,3,1","9,4,5,6","57,4,5,6","6,7,8","41,9,10","12,11,12","12,11,13"];
     const args = /* 14 */ ["sf1Sentinel","undefined","sf2Sentinel","sf3Sentinel",".b","propsToMatch","/sample.jsonl","Node.prototype.appendChild","Element.prototype.getElementsByTagName","#sf7 .fail","<b>","document.createElement","5F953nt1n3l","sf9Sentinel"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("53fcf4d2-49bb-4393-a71d-8b50f97f973d");
+})("6490c315-5e70-48b3-894c-1d146e2d3093");
 
 void 0;

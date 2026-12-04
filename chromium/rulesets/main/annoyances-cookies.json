@@ -1840,5 +1840,6 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"/consentmo_cookie_consent.js"},"id":1839,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["script"],"urlFilter":"||radio.cmc.com.hr/wp-content/plugins/complianz-gdpr/cookiebanner"},"id":1840,"priority":10},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["script"],"urlFilter":"||websight.co.il^*/cookiebanner.js"},"id":1841,"priority":30},
-{"action":{"type":"block"},"condition":{"urlFilter":"/snigel-consent."},"id":1842,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"/snigel-consent."},"id":1842,"priority":10},
+{"action":{"type":"allow"},"condition":{"domainType":"firstParty","urlFilter":"||kokuyo.com/themes/custom/kokuyo_theme/assets/js/assets/cookieconsent.js"},"id":1843,"priority":30}
 ]
