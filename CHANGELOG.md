@@ -2,6 +2,24 @@
 
 ----------
 
+### 2026.1204.2038
+
+- Updated filter lists
+
+----------
+
+### 2026.1127.1828
+
+- Updated filter lists
+
+----------
+
+### 2026.1124.1811
+
+- Updated filter lists
+
+----------
+
 ### 2026.1122.1948
 
 - [[scriptlets] Add support for path-based targets](https://github.com/gorhill/uBlock/commit/a23b117141)
