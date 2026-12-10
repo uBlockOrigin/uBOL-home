@@ -1,3 +1,4 @@
+- [Add "Stevo's AI Blocklist" as stock list](https://github.com/gorhill/uBlock/commit/88ef70cbfa)
 - Updated filter lists
 
 ----------
