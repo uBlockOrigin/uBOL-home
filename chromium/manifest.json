@@ -103,6 +103,11 @@
         "path": "/rulesets/main/annoyances-notifications.json"
       },
       {
+        "id": "stevoisiak-ai",
+        "enabled": false,
+        "path": "/rulesets/main/stevoisiak-ai.json"
+      },
+      {
         "id": "ublock-experimental",
         "enabled": false,
         "path": "/rulesets/main/ublock-experimental.json"
@@ -334,7 +339,7 @@
   "storage": {
     "managed_schema": "managed_storage.json"
   },
-  "version": "2026.1204.2038",
+  "version": "2026.1210.1510",
   "web_accessible_resources": [
     {
       "resources": [

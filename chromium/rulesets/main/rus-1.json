@@ -1088,5 +1088,8 @@
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["geo_block"]}}},"type":"redirect"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||embf.net/embed/*geo_block="},"id":1087},
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["geoBlock"]}}},"type":"redirect"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||embf.net/embed/*geoblock="},"id":1088},
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["geoBlock"]}}},"type":"redirect"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||obrut.show/*geoblock="},"id":1089},
-{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["geoBlock"]}}},"type":"redirect"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||datavex.ws/embed/*geoblock="},"id":1090}
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["geoBlock"]}}},"type":"redirect"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||datavex.ws/embed/*geoblock="},"id":1090},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["ref2"]}}},"type":"redirect"},"condition":{"initiatorDomains":["sports.ru"],"resourceTypes":["image","sub_frame","xmlhttprequest"],"urlFilter":"^ref2="},"id":1091},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["socialAlias"]}}},"type":"redirect"},"condition":{"requestDomains":["www.kinopoisk.ru"],"resourceTypes":["main_frame"],"urlFilter":"^socialAlias="},"id":1092},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["ref2"]}}},"type":"redirect"},"condition":{"requestDomains":["sports.ru"],"resourceTypes":["main_frame"],"urlFilter":"^ref2="},"id":1093}
 ]

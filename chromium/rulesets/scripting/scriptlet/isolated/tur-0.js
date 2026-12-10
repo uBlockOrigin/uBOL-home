@@ -101,7 +101,7 @@ if ( $hasHostnames$ ) {
 }
 
 if ( $hasRegexes$ ) {
-    const scriptletFromRegexes = /* 5 */ [{"needle":"macboxtv","hn":"macboxtv\\d+\\.xyz$"},"20",{"needle":"doedaturkifsa","hn":"doedaturkifsa\\d+\\.blog$"},"21",{"needle":"turkporoclub","hn":"turkporoclub\\d+\\.sbs$"},"22",{"needle":"turkifsa","hn":"turkifsa(lar)?\\d*\\.(site|art)$"},"23",{"needle":"turkifsalife","hn":"^turkifsalife\\d+\\.(blog|lat)$"},"24"];
+    const scriptletFromRegexes = /* 5 */ [{"needle":"macboxtv","hn":"macboxtv\\d+\\.xyz$"},"20",{"needle":"doedaturkifsa","hn":"doedaturkifsa\\d+\\.blog$"},"21",{"needle":"turkporoclub","hn":"turkporoclub\\d+\\.sbs$"},"22",{"needle":"turkifsa","hn":"turkifsa(lar)?\\d*\\.(site|art)$"},"23",{"needle":"turkifsalife","hn":"^turkifsalife(nt)?\\d+\\.(blog|lat|site)$"},"24"];
     const { hns, path } = scriptletGlobals.origins[0];
     for ( let i = 0, n = scriptletFromRegexes.length; i < n; i += 2 ) {
         const { needle, hn, pn } = scriptletFromRegexes[i+0];
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("6490c315-5e70-48b3-894c-1d146e2d3093");
+})("94d728e6-923f-488b-8f11-a622f68460bc");
 
 void 0;

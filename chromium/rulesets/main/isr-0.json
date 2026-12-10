@@ -144,7 +144,7 @@
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["13news.co.il","13tv.co.il"],"urlFilter":"||securepubads.g.doubleclick.net/pagead/managed/"},"id":143,"priority":30},
 {"action":{"type":"allow"},"condition":{"urlFilter":"||shukitv.ucoz.com/script/ads.js"},"id":144,"priority":30},
 {"action":{"type":"allow"},"condition":{"urlFilter":"||tornado-top.co.il/template/images/"},"id":145,"priority":30},
-{"action":{"type":"allow"},"condition":{"initiatorDomains":["www-haaretz-co-il.eu1.proxy.openathens.net","www-themarker-com.eu1.proxy.openathens.net"],"urlFilter":"*googlesyndication*/pagead/js/adsbygoogle.js"},"id":146,"priority":30},
+{"action":{"type":"allow"},"condition":{"initiatorDomains":["www-haaretz-co-il.eu1.proxy.openathens.net","www-themarker-com.eu1.proxy.openathens.net"],"urlFilter":"googlesyndication*/pagead/js/adsbygoogle.js"},"id":146,"priority":30},
 {"action":{"type":"allow"},"condition":{"resourceTypes":["stylesheet"],"urlFilter":"||jdn.co.il/wp-content/plugins/jdn_ads/js/info.css"},"id":147,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["calcalist.co.il"],"resourceTypes":["stylesheet"],"urlFilter":"||player.ynet.co.il/videojs-ima/videojs.ads.css"},"id":148,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["13news.co.il","13tv.co.il"],"resourceTypes":["image"],"urlFilter":"/advert."},"id":149,"priority":30},
@@ -289,5 +289,7 @@
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["image"],"urlFilter":"||israelprintcenter.co.il/files/banners/"},"id":288,"priority":30},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["image"],"urlFilter":"||seamall.co.il/wp-content/uploads/*_baner_"},"id":289,"priority":30},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["image"],"urlFilter":"||4chef.co.il/cdn/shop/files/baner_"},"id":290,"priority":30},
-{"action":{"type":"block"},"condition":{"resourceTypes":["script"],"urlFilter":"||hamal.co.il/advertising/"},"id":291,"priority":10}
+{"action":{"type":"block"},"condition":{"resourceTypes":["script"],"urlFilter":"||hamal.co.il/advertising/"},"id":291,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["n12.co.il"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||duns100.co.il/frame/hp"},"id":292,"priority":10},
+{"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["image"],"urlFilter":"||keter-harimon.co.il/files/banners/"},"id":293,"priority":30}
 ]

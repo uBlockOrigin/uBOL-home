@@ -1,0 +1,38 @@
+[
+{
+ "action": {
+  "redirect": {
+   "regexSubstitution": "/strictblock.html#\\0"
+  },
+  "type": "redirect"
+ },
+ "condition": {
+  "regexFilter": "^https?://.*",
+  "requestDomains": [
+   "1000fapvids.com",
+   "a.happyleafmotion.com",
+   "a.magsrv.com",
+   "acquiredeceasedundress.com",
+   "ads.juicyads.me",
+   "campfirecroutondecorator.com",
+   "cdn.havenclick.com",
+   "cdn.pornhaven.ai",
+   "cdn.twinrdengine.com",
+   "core.dreamserve.dev",
+   "guidepaparazzisurface.com",
+   "gukahdbam.com",
+   "hh-yin.pages.dev",
+   "n2j9y0x0.bxcdn.net",
+   "playhubconnect.com",
+   "porn4fap.com",
+   "robbyporn.com",
+   "static-worker.ourdream.ai"
+  ],
+  "resourceTypes": [
+   "main_frame"
+  ]
+ },
+ "id": 1,
+ "priority": 29
+}
+]

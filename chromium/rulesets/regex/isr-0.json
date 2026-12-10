@@ -1,6 +1,42 @@
 [
 {
  "action": {
+  "type": "allow"
+ },
+ "condition": {
+  "domainType": "thirdParty",
+  "initiatorDomains": [
+   "13news.co.il",
+   "13tv.co.il",
+   "bizportal.co.il",
+   "c14.co.il",
+   "calcalist.co.il",
+   "channel14.web-prd.immergo.tv",
+   "hamal.co.il",
+   "i24news.tv",
+   "maariv.co.il",
+   "mako.co.il",
+   "n12.co.il",
+   "now14.co.il",
+   "one.co.il",
+   "sheee.co.il",
+   "sport5.co.il",
+   "srugim.co.il",
+   "tech12.co.il",
+   "tvbee.co.il",
+   "walla.co.il",
+   "ynet.co.il"
+  ],
+  "regexFilter": "^[a-zA-Z0-9\\-]+:\\/+([a-zA-Z0-9\\-]{1,63}\\.)*(imasdk\\.googleapis\\.com)\\.?\\/js\\/sdkloader\\/ima3\\.js",
+  "resourceTypes": [
+   "script"
+  ]
+ },
+ "id": 1,
+ "priority": 30
+},
+{
+ "action": {
   "type": "block"
  },
  "condition": {

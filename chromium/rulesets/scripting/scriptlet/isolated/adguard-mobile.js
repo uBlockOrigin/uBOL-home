@@ -46,7 +46,7 @@ const $hasRegexes$ = false;
 const todo = new Set();
 
 if ( $hasHostnames$ ) {
-    const scriptletHostnames = /* 92 */ ["mdpr.jp","hanime.tv","m.nuvid.*","seexh.com","xhbig.com","xhvid.com","fullxh.com","lepoint.fr","m.7days.ru","m.hd21.com","megaxh.com","nan-net.jp","openxh.com","tupaki.com","xhopen.com","xhspot.com","xhtree.com","m.viptube.*","mumsnet.com","nan-net.com","openxh1.com","pornhub.com","xhamster3.*","xhmoon5.com","xhtotal.com","xhwide1.com","xhwide2.com","xhwide5.com","interxh.site","kayak.com.tr","valuexh.life","www.ixbt.com","xhaccess.com","xhadult2.com","xhadult3.com","xhamster.com","xhamster.one","xhamster13.*","xhamster16.*","xhamster17.*","xhamster18.*","xhdate.world","aawweb.beauty","colourxh.site","m.iceporn.net","m.proporn.com","slovoidilo.ua","stripchat.com","tr.usbxh.life","xhamster.desi","xhamster2.com","xhamster3.com","xhamster7.com","xhamster8.com","xhamster9.com","xhbranch5.com","xhchannel.com","xhlease.world","xhplanet2.com","galleryxh.site","liquipedia.net","m.dcinside.com","quotidiano.net","xhamster1.desi","xhamster10.com","xhamster12.com","xhamster14.com","xhamster15.com","xhamster19.com","xhamster2.desi","xhamster22.com","xhamster27.com","xhamster4.desi","xhamster40.com","xhamster5.desi","xhofficial.com","xhwebsite2.com","accuweather.com","fitnesslove.net","xhamster18.desi","xhamster19.desi","xhamster20.desi","xhamster42.desi","xhamster43.desi","xhamster44.desi","xhamster46.desi","xhamsterporno.mx","m.economictimes.com","upload.dcinside.com","watch.impress.co.jp","thestudentroom.co.uk","forum.donanimhaber.com"];
+    const scriptletHostnames = /* 93 */ ["mdpr.jp","hanime.tv","m.nuvid.*","seexh.com","xhbig.com","xhvid.com","fullxh.com","lepoint.fr","m.7days.ru","m.hd21.com","megaxh.com","nan-net.jp","openxh.com","tupaki.com","xhopen.com","xhspot.com","xhtree.com","m.viptube.*","mumsnet.com","nan-net.com","openxh1.com","pornhub.com","xhamster3.*","xhmoon5.com","xhtotal.com","xhwide1.com","xhwide2.com","xhwide5.com","interxh.site","kayak.com.tr","valuexh.life","www.ixbt.com","xhaccess.com","xhadult2.com","xhadult3.com","xhamster.com","xhamster.one","xhamster13.*","xhamster16.*","xhamster17.*","xhamster18.*","xhdate.world","aawweb.beauty","colourxh.site","m.iceporn.net","m.proporn.com","slovoidilo.ua","stripchat.com","tr.usbxh.life","xhamster.desi","xhamster2.com","xhamster3.com","xhamster7.com","xhamster8.com","xhamster9.com","xhbranch5.com","xhchannel.com","xhlease.world","xhplanet2.com","xhwebsite.com","galleryxh.site","liquipedia.net","m.dcinside.com","quotidiano.net","xhamster1.desi","xhamster10.com","xhamster12.com","xhamster14.com","xhamster15.com","xhamster19.com","xhamster2.desi","xhamster22.com","xhamster27.com","xhamster4.desi","xhamster40.com","xhamster5.desi","xhofficial.com","xhwebsite2.com","accuweather.com","fitnesslove.net","xhamster18.desi","xhamster19.desi","xhamster20.desi","xhamster42.desi","xhamster43.desi","xhamster44.desi","xhamster46.desi","xhamsterporno.mx","m.economictimes.com","upload.dcinside.com","watch.impress.co.jp","thestudentroom.co.uk","forum.donanimhaber.com"];
     const collectArglistRefIndices = (out, hn, r) => {
         let l = 0, i = 0, d = 0;
         let candidate = '';
@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 92 */ ["4,5","8","17","28","28","28","28","15","7","17","28","6","28","9","28","28","28","26","16","6","28","2,13","28","28","28","28","28","28","28","24","28","20","28","28","28","28","28","28","28","28","28","28","28","28","21,22,26","11,12","27","28","28","28","28","28","28","28","28","28","28","28","28","28","18","1","25","28","28","28","28","28","28","28","28","28","28","28","28","28","28","29","23","28","28","28","28","28","28","28","28","19","1","3","14","10"];
+        const arglistRefs = /* 93 */ ["4,5","8","17","28","28","28","28","15","7","17","28","6","28","9","28","28","28","26","16","6","28","2,13","28","28","28","28","28","28","28","24","28","20","28","28","28","28","28","28","28","28","28","28","28","28","21,22,26","11,12","27","28","28","28","28","28","28","28","28","28","28","28","28","28","28","18","1","25","28","28","28","28","28","28","28","28","28","28","28","28","28","28","29","23","28","28","28","28","28","28","28","28","19","1","3","14","10"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("6490c315-5e70-48b3-894c-1d146e2d3093");
+})("94d728e6-923f-488b-8f11-a622f68460bc");
 
 void 0;
