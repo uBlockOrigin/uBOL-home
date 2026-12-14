@@ -46,7 +46,7 @@ const $hasRegexes$ = false;
 const todo = new Set();
 
 if ( $hasHostnames$ ) {
-    const scriptletHostnames = /* 72 */ ["netq.me","dodz.pro","mudah.my","01ntn.top","123av.com","doroni.me","kiryuu.id","kuyhaa.me","91porn.com","dicrotin.*","igodesu.tv","indobo.com","kiryuu.org","kiryuu02.*","lk21semi.*","nimegami.*","njavtv.com","nokephub.*","sukasex.tv","tutwuri.id","anichin.moe","anichin.top","bokeptod.in","i-jav.space","kingbokep.*","madouqu.com","moenime.com","pemersatu.*","semprot.com","sukasex.net","westmanga.*","5.253.86.213","animekompi.*","asalunik.com","brobokep.org","jenismac.com","kimcilonly.*","kiryuu01.com","okepindo.com","simontokx.tv","ainzscans.net","bokepindo69.*","cosmicscans.*","crotpedia.net","kimcilonly.de","moutogami.com","moviekhhd.biz","streamget.win","3gpterbaru.com","info.vebma.com","kawanfilm21.co","193.142.147.230","bokepindo24.com","doujin.desu.xxx","kingbokep.media","komikcast02.com","komikdewasa.art","ngicstream.site","videyindo.space","bokepindo69.live","indoporntube.com","info-menarik.net","jurnalistekno.id","tantecentil.fans","websitebokep.com","02.cosmicscans.to","luciferdonghua.in","bahasteknologi.com","thejakartapost.com","tv1.lk21official.*","gudangmovies21.chat","kisahterlarang.site"];
+    const scriptletHostnames = /* 72 */ ["netq.me","dodz.pro","mudah.my","01ntn.top","123av.com","doroni.me","kiryuu.id","kuyhaa.me","91porn.com","dicrotin.*","igodesu.tv","indobo.com","kiryuu.org","kiryuu02.*","lk21semi.*","nimegami.*","njavtv.com","nokephub.*","sukasex.tv","tutwuri.id","anichin.moe","anichin.top","bokeptod.in","i-jav.space","kingbokep.*","madouqu.com","moenime.com","pemersatu.*","semprot.com","sukasex.net","westmanga.*","5.253.86.213","animekompi.*","asalunik.com","brobokep.org","jenismac.com","kimcilonly.*","kiryuu01.com","okepindo.com","simontokx.tv","ainzscans.net","bokepindo69.*","cosmicscans.*","crotpedia.net","kimcilonly.de","morencius.com","moutogami.com","moviekhhd.biz","streamget.win","3gpterbaru.com","info.vebma.com","kawanfilm21.co","193.142.147.230","bokepindo24.com","doujin.desu.xxx","komikcast02.com","komikdewasa.art","ngicstream.site","videyindo.space","bokepindo69.live","indoporntube.com","info-menarik.net","jurnalistekno.id","tantecentil.fans","websitebokep.com","02.cosmicscans.to","luciferdonghua.in","bahasteknologi.com","thejakartapost.com","tv1.lk21official.*","gudangmovies21.chat","kisahterlarang.site"];
     const collectArglistRefIndices = (out, hn, r) => {
         let l = 0, i = 0, d = 0;
         let candidate = '';
@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 72 */ ["20,25","27,34","18","9","27","8","27","7","9","2","27","27","27","27","6","27","27","2","27","22","27","27","27","16","4,27","30,33","21","16","1","27","27","24","3","23","27","17,24","27","27","9","15,27","24","27","27","32","27","13","26","27","14","10","27","24","9","29","27","27","12","27","27,28","27","5,27","31","22,27","27","11","9","9","17","19","27","2","27"];
+        const arglistRefs = /* 72 */ ["20,25","27,34","18","9","27","8","27","7","9","2","27","27","27","27","6","27","27","2","27","22","27","27","27","16","4,27","30,33","21","16","1","27","27","24","3","23","27","17,24","27","27","9","15,27","24","27","27","32","27","27","13","26","27","14","10","27","24","9","29","27","12","27","27,28","27","5,27","31","22,27","27","11","9","9","17","19","27","2","27"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("94d728e6-923f-488b-8f11-a622f68460bc");
+})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
 
 void 0;

@@ -68,6 +68,7 @@
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","urlFilter":"||netlify.app/text.js|"},"id":67,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||claudverification-id.beer/api.php"},"id":68,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||rivo.vin/rivo-stealer/"},"id":69,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||techsequire.com/getter.php"},"id":70,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||azuki-*.vercel.app^"},"id":71,"priority":10},
 {"action":{"type":"block"},"condition":{"excludedRequestDomains":["getgrass.io"],"requestDomains":["cc","vip"],"urlFilter":"||grass-io."},"id":72,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["web.core.windows.net"],"requestDomains":["ipwho.is"],"resourceTypes":["xmlhttprequest"]},"id":73,"priority":10},

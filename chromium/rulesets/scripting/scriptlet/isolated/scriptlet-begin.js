@@ -857,7 +857,13 @@ function safeSelf() {
     let lastLogTime = 0;
     safe.toLogText = (type, ...args) => {
         if ( args.length === 0 ) { return; }
-        const text = `[${document.location.hostname || document.location.href}]${args.join(' ')}`;
+        const strs = args.map(a => {
+            if ( typeof a === 'object' ) {
+                try { return safe.JSON_stringify(a); } catch { }
+            }
+            return `${a}`;
+        });
+        const text = `[${document.location.hostname || document.location.href}]${strs.join(' ')}`;
         if ( text === lastLogText && type === lastLogType ) {
             if ( (Date.now() - lastLogTime) < 5000 ) { return; }
         }
@@ -868,12 +874,13 @@ function safeSelf() {
     };
     try {
         const bc = new self.BroadcastChannel(scriptletGlobals.bcSecret);
+        const postMessage = self.BroadcastChannel.prototype.postMessage.bind(bc);
         let bcBuffer = [];
         safe.sendToLogger = (type, ...args) => {
             const text = safe.toLogText(type, ...args);
             if ( text === undefined ) { return; }
             if ( bcBuffer === undefined ) {
-                return bc.postMessage({ what: 'messageToLogger', type, text });
+                return postMessage({ what: 'messageToLogger', type, text });
             }
             bcBuffer.push({ type, text });
         };
@@ -883,7 +890,7 @@ function safeSelf() {
             case 'iamready!':
                 if ( bcBuffer === undefined ) { break; }
                 bcBuffer.forEach(({ type, text }) =>
-                    bc.postMessage({ what: 'messageToLogger', type, text })
+                    postMessage({ what: 'messageToLogger', type, text })
                 );
                 bcBuffer = undefined;
                 break;
@@ -895,7 +902,7 @@ function safeSelf() {
                 break;
             }
         };
-        bc.postMessage('areyouready?');
+        postMessage('areyouready?');
     } catch {
         safe.sendToLogger = (type, ...args) => {
             const text = safe.toLogText(type, ...args);
@@ -1614,6 +1621,6 @@ scriptletGlobals.functionRefs = /* 22 */ [replaceNodeText,removeNodeText,trusted
 /******************************************************************************/
 
 // End of local scope
-})("94d728e6-923f-488b-8f11-a622f68460bc");
+})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
 
 void 0;

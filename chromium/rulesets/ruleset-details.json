@@ -6,23 +6,23 @@
   "enabled": true,
   "homeURL": "https://github.com/uBlockOrigin/uAssets",
   "filters": {
-   "total": 10734,
-   "accepted": 10706,
+   "total": 10742,
+   "accepted": 10714,
    "rejected": 1
   },
   "rules": {
-   "total": 5840,
-   "plain": 5621,
-   "regex": 219,
+   "total": 5841,
+   "plain": 5624,
+   "regex": 217,
    "strictblock": 51,
    "urlskip": 241,
    "rejected": 0
   },
   "css": {
-   "generic": 676,
-   "specific": 5057
+   "generic": 673,
+   "specific": 5063
   },
-  "popups": 167
+  "popups": 170
  },
  {
   "id": "easylist",
@@ -31,20 +31,20 @@
   "enabled": true,
   "homeURL": "https://easylist.to/",
   "filters": {
-   "total": 57771,
-   "accepted": 57749,
+   "total": 56577,
+   "accepted": 56555,
    "rejected": 18
   },
   "rules": {
-   "total": 3788,
-   "plain": 3769,
+   "total": 3779,
+   "plain": 3760,
    "regex": 19,
-   "strictblock": 21,
+   "strictblock": 22,
    "rejected": 0
   },
   "css": {
-   "generic": 12323,
-   "specific": 8395
+   "generic": 12319,
+   "specific": 8388
   },
   "popups": 2607
  },
@@ -55,13 +55,13 @@
   "enabled": true,
   "homeURL": "https://easylist.to/",
   "filters": {
-   "total": 57014,
-   "accepted": 56979,
+   "total": 57053,
+   "accepted": 57018,
    "rejected": 30
   },
   "rules": {
-   "total": 9328,
-   "plain": 9321,
+   "total": 9333,
+   "plain": 9326,
    "regex": 7,
    "strictblock": 1,
    "rejected": 0
@@ -78,8 +78,8 @@
   "enabled": true,
   "homeURL": "https://pgl.yoyo.org/adservers/",
   "filters": {
-   "total": 3581,
-   "accepted": 3501,
+   "total": 3582,
+   "accepted": 3502,
    "rejected": 80
   },
   "rules": {
@@ -101,22 +101,22 @@
   "enabled": true,
   "homeURL": "https://github.com/uBlockOrigin/uAssets",
   "filters": {
-   "total": 9559,
-   "accepted": 9542,
+   "total": 9564,
+   "accepted": 9547,
    "rejected": 0
   },
   "rules": {
-   "total": 454,
-   "plain": 432,
+   "total": 455,
+   "plain": 433,
    "regex": 22,
-   "strictblock": 1055,
+   "strictblock": 1056,
    "rejected": 0
   },
   "css": {
    "generic": 53,
    "specific": 198
   },
-  "popups": 1174
+  "popups": 1175
  },
  {
   "id": "urlhaus-full",
@@ -125,8 +125,8 @@
   "enabled": true,
   "homeURL": "https://gitlab.com/malware-filter/urlhaus-filter",
   "filters": {
-   "total": 2512,
-   "accepted": 2512,
+   "total": 2552,
+   "accepted": 2552,
    "rejected": 0
   },
   "rules": {
@@ -149,20 +149,20 @@
   "tags": "mobile",
   "homeURL": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
   "filters": {
-   "total": 1560,
-   "accepted": 1556,
+   "total": 1561,
+   "accepted": 1557,
    "rejected": 4
   },
   "rules": {
-   "total": 573,
-   "plain": 564,
+   "total": 574,
+   "plain": 565,
    "regex": 9,
    "strictblock": 2,
    "rejected": 0
   },
   "css": {
    "generic": 71,
-   "specific": 4751
+   "specific": 4755
   },
   "popups": 1
  },
@@ -195,13 +195,13 @@
   "enabled": false,
   "homeURL": "https://github.com/uBlockOrigin/uAssets",
   "filters": {
-   "total": 2752,
-   "accepted": 2746,
+   "total": 2750,
+   "accepted": 2744,
    "rejected": 0
   },
   "rules": {
-   "total": 2184,
-   "plain": 2184,
+   "total": 2182,
+   "plain": 2182,
    "regex": 0,
    "rejected": 0
   },
@@ -240,20 +240,20 @@
   "enabled": false,
   "homeURL": "https://github.com/easylist/easylist#fanboy-lists",
   "filters": {
-   "total": 2219,
-   "accepted": 2218,
+   "total": 2206,
+   "accepted": 2205,
    "rejected": 0
   },
   "rules": {
-   "total": 1846,
-   "plain": 1845,
+   "total": 1835,
+   "plain": 1834,
    "regex": 1,
    "strictblock": 1,
    "rejected": 0
   },
   "css": {
    "generic": 13379,
-   "specific": 20877
+   "specific": 20913
   }
  },
  {
@@ -277,7 +277,7 @@
   },
   "css": {
    "generic": 1185,
-   "specific": 6223
+   "specific": 6231
   }
  },
  {
@@ -299,7 +299,7 @@
   },
   "css": {
    "generic": 8813,
-   "specific": 5199
+   "specific": 5200
   }
  },
  {
@@ -379,20 +379,20 @@
   "enabled": false,
   "homeURL": "https://github.com/Stevoisiak/Stevos-AI-Blocklist",
   "filters": {
-   "total": 122,
-   "accepted": 122,
+   "total": 123,
+   "accepted": 123,
    "rejected": 0
   },
   "rules": {
-   "total": 100,
-   "plain": 100,
+   "total": 101,
+   "plain": 101,
    "regex": 0,
    "strictblock": 1,
    "rejected": 0
   },
   "css": {
    "generic": 17,
-   "specific": 805
+   "specific": 808
   }
  },
  {
@@ -471,8 +471,8 @@
   "tags": "ads arabic اَلْعَرَبِيَّةُ",
   "homeURL": "https://forums.lanik.us/viewforum.php?f=98",
   "filters": {
-   "total": 1380,
-   "accepted": 1377,
+   "total": 1381,
+   "accepted": 1378,
    "rejected": 3
   },
   "rules": {
@@ -522,8 +522,8 @@
   "tags": "ads chinese 中文",
   "homeURL": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
   "filters": {
-   "total": 14311,
-   "accepted": 14302,
+   "total": 14340,
+   "accepted": 14331,
    "rejected": 3
   },
   "rules": {
@@ -534,8 +534,8 @@
    "rejected": 0
   },
   "css": {
-   "generic": 1091,
-   "specific": 3135
+   "generic": 1090,
+   "specific": 3137
   },
   "popups": 27
  },
@@ -561,7 +561,7 @@
   },
   "css": {
    "generic": 58,
-   "specific": 223
+   "specific": 225
   }
  },
  {
@@ -573,8 +573,8 @@
   "tags": "ads german deutschland luxembourgish lëtzebuerg romansh",
   "homeURL": "https://forums.lanik.us/viewforum.php?f=90",
   "filters": {
-   "total": 2311,
-   "accepted": 2308,
+   "total": 2301,
+   "accepted": 2298,
    "rejected": 3
   },
   "rules": {
@@ -586,7 +586,7 @@
   },
   "css": {
    "generic": 418,
-   "specific": 2134
+   "specific": 2130
   },
   "popups": 28
  },
@@ -623,13 +623,13 @@
   "tags": "ads finnish",
   "homeURL": "https://github.com/finnish-easylist-addition/finnish-easylist-addition",
   "filters": {
-   "total": 209,
-   "accepted": 209,
+   "total": 211,
+   "accepted": 211,
    "rejected": 0
   },
   "rules": {
-   "total": 187,
-   "plain": 184,
+   "total": 189,
+   "plain": 186,
    "regex": 3,
    "rejected": 0
   },
@@ -659,7 +659,7 @@
    "rejected": 0
   },
   "css": {
-   "generic": 1852,
+   "generic": 1851,
    "specific": 1724
   },
   "popups": 311
@@ -748,22 +748,22 @@
   "tags": "ads indonesian malay",
   "homeURL": "https://github.com/ABPindo/indonesianadblockrules",
   "filters": {
-   "total": 4439,
-   "accepted": 4439,
+   "total": 4436,
+   "accepted": 4436,
    "rejected": 0
   },
   "rules": {
-   "total": 3307,
-   "plain": 3306,
+   "total": 3304,
+   "plain": 3303,
    "regex": 1,
    "strictblock": 1,
    "rejected": 0
   },
   "css": {
-   "generic": 4352,
-   "specific": 896
+   "generic": 4345,
+   "specific": 892
   },
-  "popups": 601
+  "popups": 599
  },
  {
   "id": "ind-0",
@@ -774,19 +774,19 @@
   "tags": "ads assamese bengali gujarati hindi kannada malayalam marathi nepali punjabi sinhala tamil telugu",
   "homeURL": "https://github.com/mediumkreation/IndianList",
   "filters": {
-   "total": 5498,
-   "accepted": 5498,
+   "total": 5509,
+   "accepted": 5509,
    "rejected": 0
   },
   "rules": {
-   "total": 5455,
-   "plain": 5455,
+   "total": 5466,
+   "plain": 5466,
    "regex": 0,
    "rejected": 0
   },
   "css": {
    "generic": 7,
-   "specific": 6313
+   "specific": 6314
   },
   "popups": 2
  },
@@ -863,7 +863,7 @@
   },
   "css": {
    "generic": 24,
-   "specific": 401
+   "specific": 402
   },
   "popups": 4
  },
@@ -902,20 +902,20 @@
   "tags": "ads japanese 日本語",
   "homeURL": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
   "filters": {
-   "total": 2482,
-   "accepted": 2482,
+   "total": 2487,
+   "accepted": 2487,
    "rejected": 0
   },
   "rules": {
-   "total": 1574,
-   "plain": 1567,
-   "regex": 7,
+   "total": 1578,
+   "plain": 1570,
+   "regex": 8,
    "strictblock": 258,
    "rejected": 0
   },
   "css": {
-   "generic": 504,
-   "specific": 5518
+   "generic": 505,
+   "specific": 5527
   },
   "popups": 25
  },
@@ -941,7 +941,7 @@
   },
   "css": {
    "generic": 124,
-   "specific": 1046
+   "specific": 1048
   }
  },
  {
@@ -1068,8 +1068,8 @@
    "rejected": 0
   },
   "css": {
-   "generic": 348,
-   "specific": 841
+   "generic": 349,
+   "specific": 842
   },
   "popups": 150
  },
@@ -1110,8 +1110,8 @@
   "tags": "malware polish polski",
   "homeURL": "https://cert.pl/lista-ostrzezen/",
   "filters": {
-   "total": 28226,
-   "accepted": 28226,
+   "total": 27823,
+   "accepted": 27823,
    "rejected": 0
   },
   "rules": {
@@ -1148,7 +1148,7 @@
   },
   "css": {
    "generic": 18,
-   "specific": 599
+   "specific": 602
   },
   "popups": 2
  },
@@ -1162,20 +1162,20 @@
   "tags": "ads belarusian беларуская kazakh tatar russian русский ukrainian українська uzbek uk",
   "homeURL": "https://forums.lanik.us/viewforum.php?f=102",
   "filters": {
-   "total": 19934,
-   "accepted": 19927,
+   "total": 19937,
+   "accepted": 19930,
    "rejected": 7
   },
   "rules": {
-   "total": 6045,
-   "plain": 6028,
+   "total": 6048,
+   "plain": 6031,
    "regex": 17,
    "strictblock": 8,
    "rejected": 0
   },
   "css": {
    "generic": 1273,
-   "specific": 7751
+   "specific": 7752
   },
   "popups": 775
  },
@@ -1188,8 +1188,8 @@
   "tags": "ads belarusian беларуская kazakh tatar russian русский ukrainian українська uzbek be kk tt ru uk uz",
   "homeURL": "https://forums.lanik.us/viewforum.php?f=102",
   "filters": {
-   "total": 1571,
-   "accepted": 1570,
+   "total": 1570,
+   "accepted": 1569,
    "rejected": 1
   },
   "rules": {
@@ -1239,20 +1239,20 @@
   "tags": "ads aragonese basque catalan spanish español galician guarani portuguese português",
   "homeURL": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
   "filters": {
-   "total": 1313,
-   "accepted": 1306,
+   "total": 1315,
+   "accepted": 1308,
    "rejected": 2
   },
   "rules": {
-   "total": 948,
-   "plain": 941,
+   "total": 949,
+   "plain": 942,
    "regex": 7,
    "strictblock": 2,
    "rejected": 0
   },
   "css": {
-   "generic": 175,
-   "specific": 2035
+   "generic": 164,
+   "specific": 2028
   },
   "popups": 4
  },
@@ -1291,20 +1291,20 @@
   "tags": "ads swedish svenska",
   "homeURL": "https://github.com/lassekongo83/Frellwits-filter-lists",
   "filters": {
-   "total": 1893,
-   "accepted": 1893,
+   "total": 1898,
+   "accepted": 1898,
    "rejected": 0
   },
   "rules": {
-   "total": 1473,
-   "plain": 1469,
+   "total": 1475,
+   "plain": 1471,
    "regex": 4,
    "strictblock": 9,
    "rejected": 0
   },
   "css": {
    "generic": 311,
-   "specific": 1502
+   "specific": 1505
   },
   "popups": 8
  },
@@ -1356,7 +1356,7 @@
   },
   "css": {
    "generic": 288,
-   "specific": 4162
+   "specific": 4166
   },
   "popups": 8
  },
@@ -1395,20 +1395,20 @@
   "tags": "ads vietnamese việt",
   "homeURL": "https://abpvn.com/",
   "filters": {
-   "total": 427,
-   "accepted": 427,
+   "total": 424,
+   "accepted": 424,
    "rejected": 0
   },
   "rules": {
-   "total": 308,
-   "plain": 306,
+   "total": 305,
+   "plain": 303,
    "regex": 2,
    "strictblock": 1,
    "rejected": 0
   },
   "css": {
    "generic": 46,
-   "specific": 353
+   "specific": 352
   },
   "popups": 2
  }

@@ -562,5 +562,6 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||gamekillerapp.com/ad-top.html"},"id":561,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["hotosena.com"],"urlFilter":"||anymind360.com/js/*/ats.js"},"id":562,"priority":30},
 {"action":{"type":"block"},"condition":{"urlFilter":"||api.macour.jp/api/v*/macour/banners"},"id":563,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||api.macour.jp/api/v*/boatrace/"},"id":564,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||api.macour.jp/api/v*/boatrace/"},"id":564,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||muchohentai.com/spicy-box.gif"},"id":565,"priority":10}
 ]

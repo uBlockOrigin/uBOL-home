@@ -1,12 +1,12 @@
-Secret: 94d728e6-923f-488b-8f11-a622f68460bc
-Version: 2026.1210.1510
+Secret: a05782b8-d754-4cc6-bab1-a2aa122effc5
+Version: 2026.1214.1444
 ============================
 Listset for 'ublock-filters':
-Input filter count: 10734
-	Accepted filter count: 10706
+Input filter count: 10742
+	Accepted filter count: 10714
 	Rejected filter count: 1
-Output rule count: 7274
-	Pruning requestDomains: from 519 to 517
+Output rule count: 7278
+	Pruning requestDomains: from 520 to 518
 		Salvaged rule by ignoring 1 unsupported domain= option: erotic-beauties.com|hardsex.cc|rule34.top|sex-movies.biz|tube18.sexy|xvideos.name|booru.*
 		Salvaged rule by ignoring 1 unsupported domain= option: 8boobs.com|angelgals.com|babesexy.com|babesinporn.com|fooxybabes.com|hotbabeswanted.com|hotstunners.com|mainbabes.com|nakedbabes.club|nakedgirlsroom.com|nudebabes.sexy|pleasuregirl.net|rabbitsfun.com|sexybabes.club|sexybabesart.com|wantedbabes.com|silkengirl.*
 		Salvaged rule by ignoring 1 unsupported domain= option: web.de|gmx.*
@@ -101,43 +101,43 @@ Output rule count: 7274
 		Salvaged rule by ignoring 1 unsupported domain= option: aboutamazon.com|amzn.to|amazon.*
 		Salvaged rule by ignoring 1 unsupported domain= option: amazon.ae|amazon.ca|amazon.cn|amazon.co.jp|amazon.co.uk|amazon.com|amazon.com.au|amazon.de|amazon.es|amazon.fr|amazon.in|amazon.nl|amazon.sg|amazon.*
 		Salvaged rule by ignoring 20 unsupported domain= option: fullxh.com|megaxh.com|seexh.com|unlockxh4.com|xhaccess.com|xhadult2.com|xhadult3.com|xhamster.*|xhamster10.*|xhamster11.*|xhamster12.*|xhamster13.*|xhamster14.*|xhamster15.*|xhamster16.*|xhamster17.*|xhamster18.*|xhamster19.*|xhamster2.*|xhamster20.*|xhamster3.*|xhamster4.*|xhamster42.*|xhamster46.*|xhamster5.*|xhamster7.*|xhamster8.*|xhamsterporno.mx|xhbig.com|xhbranch5.com|xhchannel.com|xhdate.world|xhlease.world|xhmoon5.com|xhofficial.com|xhopen.com|xhplanet1.com|xhplanet2.com|xhreal2.com|xhreal3.com|xhspot.com|xhtotal.com|xhtree.com|xhvictory.com|xhwebsite.com|xhwebsite5.com|xhwide5.com
-	Maybe good regexes (raw/minimized): 254/219
-	Static rules (raw/minimized): 6781/5621
+	Maybe good regexes (raw/minimized): 253/217
+	Static rules (raw/minimized): 6786/5624
 	urlskip=: 241
 	Unsupported: 0
 
-CSS-generic-low: 174 plain CSS selectors
+CSS-generic-low: 173 plain CSS selectors
 CSS-generic-high: 70 plain CSS selectors
-CSS-generic: 432 specific CSS exceptions
-CSS-specific: 6195 distinct filters for 5054 distinct hostnames
-make-scriptlets.js / compile(): Can't find zeta_c5276a1a3e2840aba73f52a36721fdbc scriptlet
+CSS-generic: 430 specific CSS exceptions
+CSS-specific: 6208 distinct filters for 5060 distinct hostnames
+make-scriptlets.js / compile(): Can't find zeta_4986e23a52e94004b07394c2f0d647c2 scriptlet
 ============================
 Listset for 'easylist':
-Input filter count: 57771
-	Accepted filter count: 57749
+Input filter count: 56577
+	Accepted filter count: 56555
 	Rejected filter count: 18
-Output rule count: 3896
-	Pruning requestDomains: from 48505 to 48497
+Output rule count: 3887
+	Pruning requestDomains: from 47328 to 47320
 
 	Maybe good regexes (raw/minimized): 22/19
-	Static rules (raw/minimized): 3874/3769
+	Static rules (raw/minimized): 3865/3760
 	urlskip=: 0
 	Unsupported: 0
 
-CSS-generic-low: 11405 plain CSS selectors
+CSS-generic-low: 11404 plain CSS selectors
 CSS-generic-high: 427 plain CSS selectors
-CSS-generic: 491 specific CSS exceptions
-CSS-specific: 11103 distinct filters for 8395 distinct hostnames
+CSS-generic: 488 specific CSS exceptions
+CSS-specific: 11114 distinct filters for 8388 distinct hostnames
 ============================
 Listset for 'easyprivacy':
-Input filter count: 57014
-	Accepted filter count: 56979
+Input filter count: 57053
+	Accepted filter count: 57018
 	Rejected filter count: 30
-Output rule count: 9412
-	Pruning requestDomains: from 43621 to 43619
+Output rule count: 9417
+	Pruning requestDomains: from 43655 to 43653
 		Salvaged rule by ignoring 1 unsupported domain= option: allmodern.com|birchlane.com|catbirdnyc.com|gametime.co|jossandmain.com|ladym.com|libertylondon.com|mediamarkt.de|nobullproject.com|paynow.pmnts.io|perigold.com|theathletesfoot.co.nz|theathletesfoot.com.au|wayfair.*
 	Maybe good regexes (raw/minimized): 9/7
-	Static rules (raw/minimized): 9403/9321
+	Static rules (raw/minimized): 9408/9326
 	urlskip=: 0
 	Unsupported: 0
 
@@ -147,11 +147,11 @@ CSS-generic: 0 specific CSS exceptions
 CSS-specific: 3 distinct filters for 4 distinct hostnames
 ============================
 Listset for 'pgl':
-Input filter count: 3581
-	Accepted filter count: 3501
+Input filter count: 3582
+	Accepted filter count: 3502
 	Rejected filter count: 80
 Output rule count: 1
-	Pruning requestDomains: from 3501 to 3489
+	Pruning requestDomains: from 3502 to 3489
 
 	Maybe good regexes (raw/minimized): 0/0
 	Static rules (raw/minimized): 1/1
@@ -160,13 +160,13 @@ Output rule count: 1
 
 ============================
 Listset for 'ublock-badware':
-Input filter count: 9559
-	Accepted filter count: 9542
+Input filter count: 9564
+	Accepted filter count: 9547
 	Rejected filter count: 0
-Output rule count: 499
+Output rule count: 500
 
 	Maybe good regexes (raw/minimized): 24/22
-	Static rules (raw/minimized): 475/432
+	Static rules (raw/minimized): 476/433
 	urlskip=: 0
 	Unsupported: 0
 
@@ -176,11 +176,11 @@ CSS-generic: 0 specific CSS exceptions
 CSS-specific: 54 distinct filters for 198 distinct hostnames
 ============================
 Listset for 'urlhaus-full':
-Input filter count: 2512
-	Accepted filter count: 2512
+Input filter count: 2552
+	Accepted filter count: 2552
 	Rejected filter count: 0
 Output rule count: 1
-	Pruning requestDomains: from 2512 to 2491
+	Pruning requestDomains: from 2552 to 2531
 
 	Maybe good regexes (raw/minimized): 0/0
 	Static rules (raw/minimized): 1/1
@@ -189,21 +189,21 @@ Output rule count: 1
 
 ============================
 Listset for 'adguard-mobile':
-Input filter count: 1560
-	Accepted filter count: 1556
+Input filter count: 1561
+	Accepted filter count: 1557
 	Rejected filter count: 4
-Output rule count: 623
+Output rule count: 624
 	Pruning requestDomains: from 905 to 897
 
 	Maybe good regexes (raw/minimized): 10/9
-	Static rules (raw/minimized): 612/564
+	Static rules (raw/minimized): 613/565
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 20 plain CSS selectors
 CSS-generic-high: 16 plain CSS selectors
 CSS-generic: 35 specific CSS exceptions
-CSS-specific: 6390 distinct filters for 4751 distinct hostnames
+CSS-specific: 6392 distinct filters for 4755 distinct hostnames
 ============================
 Listset for 'block-lan':
 Input filter count: 93
@@ -218,10 +218,10 @@ Output rule count: 93
 
 ============================
 Listset for 'adguard-spyware-url':
-Input filter count: 2752
-	Accepted filter count: 2746
+Input filter count: 2750
+	Accepted filter count: 2744
 	Rejected filter count: 0
-Output rule count: 2701
+Output rule count: 2699
 		Salvaged rule by ignoring 2 unsupported domain= option: adgardvpn-help.*|adguard-dns.io|adguard-vpn.*|adguard.com|adguard.info
 		Salvaged rule by ignoring 1 unsupported domain= option: ya.ru|yandex.*
 		Salvaged rule by ignoring 1 unsupported domain= option: ya.ru|yandex.*
@@ -229,7 +229,7 @@ Output rule count: 2701
 		Salvaged rule by ignoring 1 unsupported domain= option: aboutamazon.com|amzn.to|amazon.*
 		Salvaged rule by ignoring 1 unsupported domain= option: aboutamazon.com|amzn.to|amazon.*
 	Maybe good regexes (raw/minimized): 0/0
-	Static rules (raw/minimized): 2738/2184
+	Static rules (raw/minimized): 2736/2182
 	urlskip=: 0
 	Unsupported: 0
 
@@ -252,11 +252,11 @@ CSS-generic: 0 specific CSS exceptions
 CSS-specific: 259 distinct filters for 162 distinct hostnames
 ============================
 Listset for 'annoyances-cookies':
-Input filter count: 2219
-	Accepted filter count: 2218
+Input filter count: 2206
+	Accepted filter count: 2205
 	Rejected filter count: 0
-Output rule count: 1892
-	Pruning requestDomains: from 135 to 134
+Output rule count: 1880
+	Pruning requestDomains: from 134 to 133
 		Salvaged rule by ignoring 2 unsupported domain= option: 1001games.com|1001hry.cz|1001jeux.fr|1001jocuri.ro|1001jogos.com.br|1001jogos.pt|1001pelit.com|1001spiele.de|10play.com.au|20min.ch|24kitchen.pt|3sat.de|a1.ro|aachener-zeitung.de|abc.com|abola.pt|account.t-mobile.com|acmemarkets.com|albertsons.com|aljazeera.com|all.accor.com|antena3.ro|atlanticsuperstore.ca|automobiles.honda.com|avon.uk.com|balduccis.com|beko.com|beobachter.ch|bergfreunde.de|bet.com|bigbearmountainresort.com|biletix.com|bk.com|blaklader.be|blaklader.ca|blaklader.ch|blaklader.com|blaklader.cz|blaklader.de|blaklader.dk|blaklader.ee|blaklader.es|blaklader.fi|blaklader.fr|blaklader.ie|blaklader.nl|blaklader.pl|blaklader.se|blaklader.uk|blick.ch|bongo.be|booking.com|boomerang-tv.pl|bostad.stockholm.se|breitbart.com|canadiantire.ca|carrsqc.com|caterpillar.com|cbs.com|cbslocal.com|cbsnews.com|cbssports.com|cc.com|channel5.com|chvnoticias.cl|ci.ford.com|cmore.fi|cnet.com|cnn.com|comicbook.com|computerbase.de|cookielaw.org|costco.ca|costco.com|costcobusinessdelivery.com|costcopharmacy.ca|crunchyroll.com|cwtv.com|darkreading.com|de.hgtv.com|delta.com|developer.confluent.io|dhl.de|digi24.ro|digitaltrends.com|disney.co.uk|disney.de|disney.dk|disney.es|disney.fi|disney.fr|disney.it|disney.nl|disney.no|disney.pl|disney.pt|disney.se|dmax.de|docs.vmware.com|drafthouse.com|e-ladestation.aldi-sued.de|elisa.fi|elkspel.nl|elle.se|elsevier.support|embed.sportsline.com|epicgames.com|eu.usatoday.com|eurogamer.cz|eurogamer.de|eurogamer.es|eurogamer.it|eurogamer.net|eurogamer.nl|eurogamer.pl|eurogamer.pt|eurosport.de|filiale.kaufland.de|financemagnates.com|foodandwine.com|fordblueadvantage.com|fortinos.ca|foxchannels.com.tr|ga.de|games.miamiherald.com|gamescom.global|gamespot.com|geappliances.com|geizhals.at|giantbomb.com|giochixl.it|glamour.de|globalblue.com|glovoapp.com|gmx.co.uk|gmx.com|gmx.fr|gq-magazine.co.uk|gqmagazine.fr|grajteraz.pl|haggen.com|heute.at|homedepot.ca|id.trimble.com|ikea.com|ikonpass.com|indiewire.com|informationweek.com|insideevs.com|isladejuegos.com|itau.com.br|jatekokxl.hu|jetztspielen.ws|jewelosco.com|juegosjuegos.ws|kanald.ro|karriere.mcdonalds.de|kawasaki.com|khanacademy.org|kijk.nl|kingsfoodmarkets.com|kizi.com|kralmuzik.com.tr|larousse.fr|lippu.fi|listen.tidal.com|locator.dhl.com|louvrehotels.com|mail.com|maxi.ca|mcdelivery.de|mensjournal.com|mesta.net|metabomb.net|metacritic.com|metrobyt-mobile.com|midomi.com|milwaukeetool.eu|motorsport-total.com|movistar.es|mtv.com|mtvuutiset.fi|muscleandfitness.com|nachrichten.at|nascar.com|natgeotv.com|nationalgeographic.de|nbcolympics.com|nbcsports.com|netzwelt.de|new.cappex.com|newegg.com|newfoundlandgrocerystores.ca|newyorkcityfc.com|newyorker.com|next.co.uk|nhl.com|nintendo.at|nintendo.be|nintendo.ch|nintendo.co.uk|nintendo.co.za|nintendo.com|nintendo.de|nintendo.es|nintendo.fr|nintendo.it|nintendo.pt|nintendo.ru|nofrills.ca|nowtv.com.tr|npr.org|ns.nl|ntv.com.tr|nutmeg.com|observatornews.ro|oe24.at|olx.pl|olympics.com|omnipod.com|onlinebanking.natwest.com|paixnidiaxl.gr|palisadestahoe.com|papajohns.com|paramountplus.com|parkside-diy.com|patagonia.com|pavilions.com|payback.at|peacocktv.com|pearson.com|peta.de|pitchfork.com|player.pl|pluto.tv|popculture.com|popeyes.com|popeyeschicken.ca|popsugar.co.uk|porn300.com|pricerunner.com|pricerunner.dk|pricerunner.se|profit.ro|provigo.ca|proximus.be|proximus.com|publicstorage.com|pumpkin.care|questdiagnostics.com|quora.com|rackroomshoes.com|randalls.com|rd.com|realcanadiansuperstore.ca|redbull.com|redbullracing.com|reuters.com|roastmarket.de|rockpapershotgun.com|rp-online.de|rte.ie|rtl.nl|rtlplay.be|rtlxl.nl|rts.ch|ryobitools.eu|saal-digital.at|saal-digital.bg|saal-digital.ch|saal-digital.com|saal-digital.cz|saal-digital.de|saal-digital.dk|saal-digital.ee|saal-digital.es|saal-digital.eu|saal-digital.fi|saal-digital.fr|saal-digital.gr|saal-digital.hu|saal-digital.lt|saal-digital.lv|saal-digital.nl|saal-digital.pl|saal-digital.pt|saal-digital.ro|saal-digital.se|saal-digital.si|saal-digital.sk|saarbruecker-zeitung.de|safeway.com|salesforce.com|schindler.com|scopely.com|sebrae.com.br|shaws.com|shop.mango.com|shopamigos.com|skateboarding.transworld.net|sony.*|sony.pl|soundcloud.com|southpark.de|southpark.lat|southparkstudios.co.uk|southparkstudios.com|southparkstudios.com.br|southparkstudios.nu|spektrum.de|spel.nl|spelletjes.nl|spelo.se|spiele.bild.de|spiele.stern.de|spillespill.no|spilxl.dk|sportiva.shueisha.co.jp|squareup.com|starmarket.com|start.gg|starwarscelebration.com|steamboat.com|stirileprotv.ro|subway.com|superporn.com|surfer.com|syfy.com|ted.com|teenvogue.com|telenet.be|thejournal.ie|thetrainline.com|theverge.com|tickethour.com|ticketmaster.ae|ticketmaster.at|ticketmaster.be|ticketmaster.ca|ticketmaster.ch|ticketmaster.cl|ticketmaster.co.il|ticketmaster.co.nz|ticketmaster.co.uk|ticketmaster.co.za|ticketmaster.com|ticketmaster.com.au|ticketmaster.com.br|ticketmaster.com.mx|ticketmaster.cz|ticketmaster.de|ticketmaster.dk|ticketmaster.es|ticketmaster.fi|ticketmaster.fr|ticketmaster.gr|ticketmaster.ie|ticketmaster.it|ticketmaster.nl|ticketmaster.no|ticketmaster.pe|ticketmaster.pl|ticketmaster.se|ticketmaster.sg|tio.ch|tips.at|tixcraft.com|tntsports.co.uk|tokfm.pl|tomthumb.com|toteraz.pl|travelandleisure.com|tredz.co.uk|tripadvisor.at|tripadvisor.be|tripadvisor.ca|tripadvisor.ch|tripadvisor.cl|tripadvisor.cn|tripadvisor.co|tripadvisor.co.id|tripadvisor.co.il|tripadvisor.co.kr|tripadvisor.co.nz|tripadvisor.co.uk|tripadvisor.co.za|tripadvisor.com|tripadvisor.com.ar|tripadvisor.com.au|tripadvisor.com.br|tripadvisor.com.eg|tripadvisor.com.gr|tripadvisor.com.hk|tripadvisor.com.mx|tripadvisor.com.my|tripadvisor.com.pe|tripadvisor.com.ph|tripadvisor.com.sg|tripadvisor.com.tr|tripadvisor.com.tw|tripadvisor.com.ve|tripadvisor.com.vn|tripadvisor.de|tripadvisor.dk|tripadvisor.es|tripadvisor.fr|tripadvisor.ie|tripadvisor.in|tripadvisor.it|tripadvisor.jp|tripadvisor.nl|tripadvisor.pt|tripadvisor.ru|tripadvisor.se|trustpilot.com|trustradius.com|tt.com|tunein.com|tvguide.com|tvn.pl|tvn24.pl|uber-platz.de|udemy.com|uefa.com|unity.com|upc.pl|uphold.com|usanetwork.com|usmagazine.com|uw.co.uk|valumart.ca|vanityfair.com|vg247.com|victorinox.com|videoland.com|vimeo.com|vinted.*|vizio.com|vkmag.com|vogue.co.jp|vogue.co.uk|vogue.com|vogue.com.tw|vogue.de|vogue.es|vogue.fr|vogue.in|vogue.it|vogue.mx|vogue.ph|vol.at|volksfreund.de|vons.com|wallapop.com|wargaming.net|watson.ch|webuyanycar.com|weddingbee.com|westernunion.com|wetter.at|wired.com|wizzair.com|worldmarathonmajors.com|worldoftanks.ru|worldsurfleague.com|wpb.shueisha.co.jp|wrangler.com|wrc.com|wz.de|yallo.tv|yourindependentgrocer.ca|ysk.no|yvesrocher.com.tr|zdf.de|zdnet.com|zehrs.ca|zoom.us
 		Salvaged rule by ignoring 2 unsupported domain= option: southpark.*|southpark.cc.com|southpark.de|southpark.lat|southpark.su|southparkstudios.*|southparkstudios.co.uk|southparkstudios.com|southparkstudios.com.br|southparkstudios.nu
 		Salvaged rule by ignoring 1 unsupported domain= option: cbs.com|cbsnews.com|chipotle.com|realtruck.com|southpark.cc.com|southparkstudios.*
@@ -266,14 +266,14 @@ Output rule count: 1892
 		Salvaged rule by ignoring 2 unsupported domain= option: southpark.*|southpark.cc.com|southpark.de|southpark.lat|southpark.su|southparkstudios.*|southparkstudios.co.uk|southparkstudios.com|southparkstudios.com.br|southparkstudios.nu
 		Salvaged rule by ignoring 1 unsupported domain= option: alternate.de|andrewgriffith.cpa|atv.at|bayer04.de|bsr.de|cambio-carsharing.de|casino.psk.hr|dfbplay.tv|douglas.de|dr-beckmann.com|falke.com|festool.at|festool.be|festool.bg|festool.ch|festool.cn|festool.co.kr|festool.co.uk|festool.co.za|festool.com|festool.cz|festool.de|festool.dk|festool.es|festool.fi|festool.fr|festool.hu|festool.ie|festool.it|festool.lt|festool.nl|festool.no|festool.pl|festool.pt|festool.ro|festool.ru|festool.se|festool.sk|festool.ua|festoolcanada.com|festoolusa.com|flaschenpost.de|hamburg-business.com|highsnobiety.com|hornbach.nl|hypofriend.de|immowelt.de|joyn.at|joyn.de|kicker.de|mbusa.com|meubelo.nl|meubles.fr|moebel.de|moebel24.at|moebel24.ch|morenutrition.de|oeamtc.at|paketshop.myhermes.de|personio.com|poco.de|post.ch|postbank.de|prosieben.at|puls4.com|radiobob.de|ran.de|rts.ch|s-pankki.fi|salzburg.info|sat1.at|schlager.radio|sportdeutschland.tv|srf.ch|verivox.de|wetter.com|zalando.*
 	Maybe good regexes (raw/minimized): 1/1
-	Static rules (raw/minimized): 1891/1845
+	Static rules (raw/minimized): 1879/1834
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 12694 plain CSS selectors
 CSS-generic-high: 168 plain CSS selectors
 CSS-generic: 517 specific CSS exceptions
-CSS-specific: 7601 distinct filters for 20877 distinct hostnames
+CSS-specific: 7607 distinct filters for 20913 distinct hostnames
 ============================
 Listset for 'annoyances-overlays':
 Input filter count: 473
@@ -289,7 +289,7 @@ Output rule count: 358
 CSS-generic-low: 1155 plain CSS selectors
 CSS-generic-high: 14 plain CSS selectors
 CSS-generic: 16 specific CSS exceptions
-CSS-specific: 4811 distinct filters for 6223 distinct hostnames
+CSS-specific: 4812 distinct filters for 6231 distinct hostnames
 ============================
 Listset for 'annoyances-social':
 Input filter count: 670
@@ -305,7 +305,7 @@ Output rule count: 599
 CSS-generic-low: 8573 plain CSS selectors
 CSS-generic-high: 121 plain CSS selectors
 CSS-generic: 119 specific CSS exceptions
-CSS-specific: 3400 distinct filters for 5199 distinct hostnames
+CSS-specific: 3400 distinct filters for 5200 distinct hostnames
 ============================
 Listset for 'annoyances-widgets':
 Input filter count: 252
@@ -355,23 +355,23 @@ Output rule count: 291
 CSS-generic-low: 263 plain CSS selectors
 CSS-generic-high: 11 plain CSS selectors
 CSS-generic: 16 specific CSS exceptions
-CSS-specific: 813 distinct filters for 1273 distinct hostnames
+CSS-specific: 814 distinct filters for 1273 distinct hostnames
 ============================
 Listset for 'stevoisiak-ai':
-Input filter count: 122
-	Accepted filter count: 122
+Input filter count: 123
+	Accepted filter count: 123
 	Rejected filter count: 0
-Output rule count: 103
+Output rule count: 104
 
 	Maybe good regexes (raw/minimized): 0/0
-	Static rules (raw/minimized): 103/100
+	Static rules (raw/minimized): 104/101
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 8 plain CSS selectors
 CSS-generic-high: 9 plain CSS selectors
 CSS-generic: 0 specific CSS exceptions
-CSS-specific: 2070 distinct filters for 805 distinct hostnames
+CSS-specific: 2071 distinct filters for 808 distinct hostnames
 ============================
 Listset for 'ublock-experimental':
 Input filter count: 0
@@ -419,8 +419,8 @@ CSS-generic: 0 specific CSS exceptions
 CSS-specific: 254 distinct filters for 109 distinct hostnames
 ============================
 Listset for 'ara-0':
-Input filter count: 1380
-	Accepted filter count: 1377
+Input filter count: 1381
+	Accepted filter count: 1378
 	Rejected filter count: 3
 Output rule count: 903
 
@@ -451,12 +451,12 @@ CSS-generic: 4 specific CSS exceptions
 CSS-specific: 414 distinct filters for 185 distinct hostnames
 ============================
 Listset for 'chn-0':
-Input filter count: 14311
-	Accepted filter count: 14302
+Input filter count: 14340
+	Accepted filter count: 14331
 	Rejected filter count: 3
 Output rule count: 6051
-	Pruning requestDomains: from 5882 to 5881
-	Pruning requestDomains: from 240 to 238
+	Pruning requestDomains: from 5910 to 5909
+	Pruning requestDomains: from 241 to 239
 
 	Maybe good regexes (raw/minimized): 26/24
 	Static rules (raw/minimized): 6025/5903
@@ -465,8 +465,8 @@ Output rule count: 6051
 
 CSS-generic-low: 615 plain CSS selectors
 CSS-generic-high: 145 plain CSS selectors
-CSS-generic: 331 specific CSS exceptions
-CSS-specific: 7210 distinct filters for 3132 distinct hostnames
+CSS-generic: 330 specific CSS exceptions
+CSS-specific: 7214 distinct filters for 3134 distinct hostnames
 ============================
 Listset for 'cze-0':
 Input filter count: 255
@@ -482,11 +482,11 @@ Output rule count: 149
 CSS-generic-low: 42 plain CSS selectors
 CSS-generic-high: 4 plain CSS selectors
 CSS-generic: 12 specific CSS exceptions
-CSS-specific: 356 distinct filters for 223 distinct hostnames
+CSS-specific: 357 distinct filters for 225 distinct hostnames
 ============================
 Listset for 'deu-0':
-Input filter count: 2311
-	Accepted filter count: 2308
+Input filter count: 2301
+	Accepted filter count: 2298
 	Rejected filter count: 3
 Output rule count: 1882
 
@@ -498,7 +498,7 @@ Output rule count: 1882
 CSS-generic-low: 340 plain CSS selectors
 CSS-generic-high: 35 plain CSS selectors
 CSS-generic: 43 specific CSS exceptions
-CSS-specific: 3334 distinct filters for 2134 distinct hostnames
+CSS-specific: 3328 distinct filters for 2130 distinct hostnames
 ============================
 Listset for 'est-0':
 Input filter count: 261
@@ -517,20 +517,20 @@ CSS-generic: 2 specific CSS exceptions
 CSS-specific: 188 distinct filters for 69 distinct hostnames
 ============================
 Listset for 'fin-0':
-Input filter count: 209
-	Accepted filter count: 209
+Input filter count: 211
+	Accepted filter count: 211
 	Rejected filter count: 0
-Output rule count: 190
+Output rule count: 192
 
 	Maybe good regexes (raw/minimized): 3/3
-	Static rules (raw/minimized): 187/184
+	Static rules (raw/minimized): 189/186
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 54 plain CSS selectors
 CSS-generic-high: 14 plain CSS selectors
 CSS-generic: 6 specific CSS exceptions
-CSS-specific: 897 distinct filters for 543 distinct hostnames
+CSS-specific: 902 distinct filters for 543 distinct hostnames
 ============================
 Listset for 'fra-0':
 Input filter count: 12977
@@ -551,8 +551,8 @@ Output rule count: 4174
 
 CSS-generic-low: 1645 plain CSS selectors
 CSS-generic-high: 29 plain CSS selectors
-CSS-generic: 178 specific CSS exceptions
-CSS-specific: 2597 distinct filters for 1724 distinct hostnames
+CSS-generic: 177 specific CSS exceptions
+CSS-specific: 2596 distinct filters for 1724 distinct hostnames
 ============================
 Listset for 'grc-0':
 Input filter count: 480
@@ -603,37 +603,37 @@ CSS-generic: 5 specific CSS exceptions
 CSS-specific: 1216 distinct filters for 499 distinct hostnames
 ============================
 Listset for 'idn-0':
-Input filter count: 4439
-	Accepted filter count: 4439
+Input filter count: 4436
+	Accepted filter count: 4436
 	Rejected filter count: 0
-Output rule count: 3328
+Output rule count: 3325
 		Salvaged rule by ignoring 12 unsupported domain= option: anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 		Salvaged rule by ignoring 1 unsupported domain= option: juraganfilm.info|juragan.*
 	Maybe good regexes (raw/minimized): 1/1
-	Static rules (raw/minimized): 3327/3306
+	Static rules (raw/minimized): 3324/3303
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 404 plain CSS selectors
-CSS-generic-high: 3939 plain CSS selectors
+CSS-generic-high: 3932 plain CSS selectors
 CSS-generic: 9 specific CSS exceptions
-CSS-specific: 1613 distinct filters for 896 distinct hostnames
+CSS-specific: 1616 distinct filters for 892 distinct hostnames
 ============================
 Listset for 'ind-0':
-Input filter count: 5498
-	Accepted filter count: 5498
+Input filter count: 5509
+	Accepted filter count: 5509
 	Rejected filter count: 0
-Output rule count: 5472
+Output rule count: 5483
 
 	Maybe good regexes (raw/minimized): 0/0
-	Static rules (raw/minimized): 5472/5455
+	Static rules (raw/minimized): 5483/5466
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 0 plain CSS selectors
 CSS-generic-high: 0 plain CSS selectors
 CSS-generic: 7 specific CSS exceptions
-CSS-specific: 5268 distinct filters for 6313 distinct hostnames
+CSS-specific: 5271 distinct filters for 6314 distinct hostnames
 ============================
 Listset for 'irn-0':
 Input filter count: 1314
@@ -679,7 +679,7 @@ Output rule count: 330
 CSS-generic-low: 3 plain CSS selectors
 CSS-generic-high: 0 plain CSS selectors
 CSS-generic: 21 specific CSS exceptions
-CSS-specific: 897 distinct filters for 401 distinct hostnames
+CSS-specific: 898 distinct filters for 402 distinct hostnames
 ============================
 Listset for 'ita-0':
 Input filter count: 1161
@@ -698,21 +698,21 @@ CSS-generic: 7 specific CSS exceptions
 CSS-specific: 2611 distinct filters for 2801 distinct hostnames
 ============================
 Listset for 'jpn-1':
-Input filter count: 2482
-	Accepted filter count: 2482
+Input filter count: 2487
+	Accepted filter count: 2487
 	Rejected filter count: 0
-Output rule count: 1644
-	Pruning requestDomains: from 189 to 188
+Output rule count: 1648
+	Pruning requestDomains: from 190 to 189
 
-	Maybe good regexes (raw/minimized): 7/7
-	Static rules (raw/minimized): 1637/1567
+	Maybe good regexes (raw/minimized): 8/8
+	Static rules (raw/minimized): 1640/1570
 	urlskip=: 0
 	Unsupported: 0
 
-CSS-generic-low: 108 plain CSS selectors
+CSS-generic-low: 109 plain CSS selectors
 CSS-generic-high: 14 plain CSS selectors
 CSS-generic: 382 specific CSS exceptions
-CSS-specific: 9573 distinct filters for 5518 distinct hostnames
+CSS-specific: 9580 distinct filters for 5527 distinct hostnames
 ============================
 Listset for 'kor-1':
 Input filter count: 1649
@@ -729,7 +729,7 @@ Output rule count: 1158
 CSS-generic-low: 10 plain CSS selectors
 CSS-generic-high: 73 plain CSS selectors
 CSS-generic: 41 specific CSS exceptions
-CSS-specific: 1971 distinct filters for 986 distinct hostnames
+CSS-specific: 1959 distinct filters for 988 distinct hostnames
 make-scriptlets.js / compile(): Can't find scis.js scriptlet
 ============================
 Listset for 'ltu-0':
@@ -810,8 +810,8 @@ Output rule count: 791
 
 CSS-generic-low: 244 plain CSS selectors
 CSS-generic-high: 62 plain CSS selectors
-CSS-generic: 42 specific CSS exceptions
-CSS-specific: 1615 distinct filters for 841 distinct hostnames
+CSS-generic: 43 specific CSS exceptions
+CSS-specific: 1616 distinct filters for 842 distinct hostnames
 make-scriptlets.js / compile(): Can't find golem.de.js scriptlet
 Rejecting +js(trusted-click-element.js,.btns-container > button[title="Tilpass cookies"]): nor-0 is not trusted
 make-scriptlets.js / compile(): Can't find std.js scriptlet
@@ -840,11 +840,11 @@ make-scriptlets.js / compile(): Can't find ac.js scriptlet
 make-scriptlets.js / compile(): Can't find ac.js scriptlet
 ============================
 Listset for 'pol-3':
-Input filter count: 28226
-	Accepted filter count: 28226
+Input filter count: 27823
+	Accepted filter count: 27823
 	Rejected filter count: 0
 Output rule count: 1
-	Pruning requestDomains: from 28226 to 22117
+	Pruning requestDomains: from 27823 to 22509
 
 	Maybe good regexes (raw/minimized): 0/0
 	Static rules (raw/minimized): 1/1
@@ -867,30 +867,30 @@ Output rule count: 474
 CSS-generic-low: 10 plain CSS selectors
 CSS-generic-high: 4 plain CSS selectors
 CSS-generic: 4 specific CSS exceptions
-CSS-specific: 1193 distinct filters for 599 distinct hostnames
+CSS-specific: 1195 distinct filters for 602 distinct hostnames
 ============================
 Listset for 'rus-0':
-Input filter count: 19934
-	Accepted filter count: 19927
+Input filter count: 19937
+	Accepted filter count: 19930
 	Rejected filter count: 7
-Output rule count: 6240
+Output rule count: 6243
 
 	Maybe good regexes (raw/minimized): 17/17
-	Static rules (raw/minimized): 6223/6028
+	Static rules (raw/minimized): 6226/6031
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 316 plain CSS selectors
 CSS-generic-high: 632 plain CSS selectors
 CSS-generic: 325 specific CSS exceptions
-CSS-specific: 12327 distinct filters for 7750 distinct hostnames
+CSS-specific: 12333 distinct filters for 7751 distinct hostnames
 make-scriptlets.js / compile(): Can't find twitch-videoad.js scriptlet
 ============================
 Listset for 'rus-1':
-Input filter count: 1571
-	Accepted filter count: 1570
+Input filter count: 1570
+	Accepted filter count: 1569
 	Rejected filter count: 1
-Output rule count: 1038
+Output rule count: 1037
 	Pruning requestDomains: from 408 to 407
 		Salvaged rule by ignoring 1 unsupported domain= option: dzen.ru|ya.ru|yandex.by|yandex.kz|yandex.lv|yandex.ru|yandex.uz|yandex.*
 		Salvaged rule by ignoring 1 unsupported domain= option: auto.ru|dzen.ru|sportsdzen.ru|ya.ru|yandex.by|yandex.kz|yandex.lv|yandex.ru|yandex.uz|yandex.*
@@ -928,22 +928,22 @@ CSS-generic: 14 specific CSS exceptions
 CSS-specific: 1681 distinct filters for 1452 distinct hostnames
 ============================
 Listset for 'spa-1':
-Input filter count: 1313
-	Accepted filter count: 1306
+Input filter count: 1315
+	Accepted filter count: 1308
 	Rejected filter count: 2
-Output rule count: 1073
+Output rule count: 1074
 		Salvaged rule by ignoring 5 unsupported domain= option: cuevana.*|cuevana2.*|cuevana2espanol.*|cuevana3.*|gnula.*|pelispedia.life|poseidonhd2.co
 		Salvaged rule by ignoring 1 unsupported domain= option: pelisplushd.net|cuevana3.*
 		Salvaged rule by ignoring 1 unsupported domain= option: pelisplushd.net|cuevana3.*
 	Maybe good regexes (raw/minimized): 7/7
-	Static rules (raw/minimized): 1066/941
+	Static rules (raw/minimized): 1067/942
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 88 plain CSS selectors
 CSS-generic-high: 4 plain CSS selectors
-CSS-generic: 83 specific CSS exceptions
-CSS-specific: 3751 distinct filters for 2034 distinct hostnames
+CSS-generic: 72 specific CSS exceptions
+CSS-specific: 3755 distinct filters for 2027 distinct hostnames
 ============================
 Listset for 'svn-0':
 Input filter count: 130
@@ -962,20 +962,20 @@ CSS-generic: 0 specific CSS exceptions
 CSS-specific: 366 distinct filters for 152 distinct hostnames
 ============================
 Listset for 'swe-1':
-Input filter count: 1893
-	Accepted filter count: 1893
+Input filter count: 1898
+	Accepted filter count: 1898
 	Rejected filter count: 0
-Output rule count: 1507
+Output rule count: 1510
 
 	Maybe good regexes (raw/minimized): 4/4
-	Static rules (raw/minimized): 1503/1469
+	Static rules (raw/minimized): 1506/1471
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 248 plain CSS selectors
 CSS-generic-high: 54 plain CSS selectors
 CSS-generic: 9 specific CSS exceptions
-CSS-specific: 1573 distinct filters for 1502 distinct hostnames
+CSS-specific: 1576 distinct filters for 1505 distinct hostnames
 ============================
 Listset for 'tha-0':
 Input filter count: 779
@@ -1021,7 +1021,7 @@ Output rule count: 1445
 CSS-generic-low: 169 plain CSS selectors
 CSS-generic-high: 63 plain CSS selectors
 CSS-generic: 56 specific CSS exceptions
-CSS-specific: 3874 distinct filters for 4010 distinct hostnames
+CSS-specific: 3876 distinct filters for 4014 distinct hostnames
 ============================
 Listset for 'ukr-0':
 Input filter count: 3345
@@ -1042,17 +1042,17 @@ CSS-generic: 113 specific CSS exceptions
 CSS-specific: 1598 distinct filters for 1284 distinct hostnames
 ============================
 Listset for 'vie-1':
-Input filter count: 427
-	Accepted filter count: 427
+Input filter count: 424
+	Accepted filter count: 424
 	Rejected filter count: 0
-Output rule count: 327
+Output rule count: 324
 
 	Maybe good regexes (raw/minimized): 2/2
-	Static rules (raw/minimized): 325/306
+	Static rules (raw/minimized): 322/303
 	urlskip=: 0
 	Unsupported: 0
 
 CSS-generic-low: 20 plain CSS selectors
 CSS-generic-high: 4 plain CSS selectors
 CSS-generic: 22 specific CSS exceptions
-CSS-specific: 655 distinct filters for 353 distinct hostnames
+CSS-specific: 654 distinct filters for 352 distinct hostnames

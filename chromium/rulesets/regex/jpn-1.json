@@ -19,6 +19,23 @@
  "condition": {
   "domainType": "firstParty",
   "initiatorDomains": [
+   "matomeantena.com"
+  ],
+  "regexFilter": "\\.com\\/[0-9a-z]+\\/[A-Za-z]+\\?z=\\d+$",
+  "resourceTypes": [
+   "script"
+  ]
+ },
+ "id": 2,
+ "priority": 10
+},
+{
+ "action": {
+  "type": "block"
+ },
+ "condition": {
+  "domainType": "firstParty",
+  "initiatorDomains": [
    "hime.me",
    "konyoku.net",
    "toukou.tv",

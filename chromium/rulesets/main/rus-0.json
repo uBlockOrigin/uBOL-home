@@ -1080,7 +1080,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||comfysoft.ru/images/programmes/"},"id":1079,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||comicsbook.ru/promo/"},"id":1080,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||comments.bot/api/rtp/"},"id":1081,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||comments.ua/_abc_image/"},"id":1082,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||cdn.nemedia.codes/js/player/*/main.js"},"id":1082,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["blitzfoxhub.com","onlinelpu.ru","ryfma.com"],"urlFilter":"||an.yandex.ru/system/context.js|"},"id":1083,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["1ttv.net","androidhost.ru","citydog.by","coil32.ru","coinvesti.ru","futurenet.club","gallerix.ru","imgpay.ru","instrukzii.ru","lingust.ru","newsarium.org","provladimir.ru","realstrannik.com","realstream.pw","routes.in.ua","rubukkit.org","rzn.info","seriatv.ru","smizu.ru","sportbox.ru","toolson.net","ualinux.com","vsimppt.com.ua","wpnice.ru","xn--80ajbwpejjci7c.xn--p1ai","zdravedae.com"],"urlFilter":"/advertisement."},"id":1084,"priority":30},
 {"action":{"type":"block"},"condition":{"urlFilter":"||companion.ua/www/images/"},"id":1085,"priority":10},
@@ -1437,7 +1437,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||hi-fi.ru/bitrix/images/"},"id":1436,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||hi-fi.ru/js/bidding.js"},"id":1437,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||hi-fidelity-forum.com/_partners/"},"id":1438,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||hibiny.ru/images/peks/"},"id":1439,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||hibiny.ru/js/adfox_"},"id":1439,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||hideme.ru/images/prx/prx_bnr_"},"id":1440,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||hiex.ru/promo/"},"id":1441,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||hindcine.tv/cstmvast.xml"},"id":1442,"priority":10},
@@ -2300,7 +2300,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||russian.fi/include/banners.php"},"id":2299,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["lk.rt.ru"],"urlFilter":"||wink.ru/omnichat/*/trailer"},"id":2300,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||russiandc.com/ebs_show.php?"},"id":2301,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/js/informb_"},"id":2302,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||hibiny.ru/js/scripts_floorad.js"},"id":2302,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||russpornotube.com/ext/"},"id":2303,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||rustaste.ru/aliban"},"id":2304,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||rustrackers.ru/banner_"},"id":2305,"priority":10},
@@ -6026,5 +6026,8 @@
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||liveball.*/vast"},"id":6025,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/endpoints/materials/otvetai*."},"id":6026,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["media"],"urlFilter":"/plugins/kinobalancer/assets/front/vdeos/otvetai"},"id":6027,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/xho3nc4h9ua?"},"id":6028,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/*/ad_banner_"},"id":6028,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/images/blg."},"id":6029,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/rt/rt_all.js"},"id":6030,"priority":10},
+{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/akod0p?"},"id":6031,"priority":10}
 ]

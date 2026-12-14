@@ -1966,7 +1966,7 @@ function m3uPrune(
             safe.uboLog(toLog.join('\n'));
         }
         return responseAfter;
-    })
+    });
     self.XMLHttpRequest.prototype.open = new Proxy(self.XMLHttpRequest.prototype.open, {
         apply: async (target, thisArg, args) => {
             if ( reUrl.test(urlFromArg(args[1])) === false ) {
@@ -3613,7 +3613,13 @@ function safeSelf() {
     let lastLogTime = 0;
     safe.toLogText = (type, ...args) => {
         if ( args.length === 0 ) { return; }
-        const text = `[${document.location.hostname || document.location.href}]${args.join(' ')}`;
+        const strs = args.map(a => {
+            if ( typeof a === 'object' ) {
+                try { return safe.JSON_stringify(a); } catch { }
+            }
+            return `${a}`;
+        });
+        const text = `[${document.location.hostname || document.location.href}]${strs.join(' ')}`;
         if ( text === lastLogText && type === lastLogType ) {
             if ( (Date.now() - lastLogTime) < 5000 ) { return; }
         }
@@ -3624,12 +3630,13 @@ function safeSelf() {
     };
     try {
         const bc = new self.BroadcastChannel(scriptletGlobals.bcSecret);
+        const postMessage = self.BroadcastChannel.prototype.postMessage.bind(bc);
         let bcBuffer = [];
         safe.sendToLogger = (type, ...args) => {
             const text = safe.toLogText(type, ...args);
             if ( text === undefined ) { return; }
             if ( bcBuffer === undefined ) {
-                return bc.postMessage({ what: 'messageToLogger', type, text });
+                return postMessage({ what: 'messageToLogger', type, text });
             }
             bcBuffer.push({ type, text });
         };
@@ -3639,7 +3646,7 @@ function safeSelf() {
             case 'iamready!':
                 if ( bcBuffer === undefined ) { break; }
                 bcBuffer.forEach(({ type, text }) =>
-                    bc.postMessage({ what: 'messageToLogger', type, text })
+                    postMessage({ what: 'messageToLogger', type, text })
                 );
                 bcBuffer = undefined;
                 break;
@@ -3651,7 +3658,7 @@ function safeSelf() {
                 break;
             }
         };
-        bc.postMessage('areyouready?');
+        postMessage('areyouready?');
     } catch {
         safe.sendToLogger = (type, ...args) => {
             const text = safe.toLogText(type, ...args);
@@ -4067,10 +4074,25 @@ function trustedPreventDomBypass(
     if ( methodPath === '' ) { return; }
     const safe = safeSelf();
     const logPrefix = safe.makeLogPrefix('trusted-prevent-dom-bypass', methodPath, targetProp);
+    const elemQSA = self.Element.prototype.querySelectorAll;
+    const fragQSA = self.DocumentFragment.prototype.querySelectorAll;
     proxyApplyFn(methodPath, function(context) {
-        const elems = new Set(context.callArgs.filter(e => e instanceof HTMLElement));
+        // Collect embedded contexts nested in the inserted nodes before the
+        // call, since a DocumentFragment is emptied once inserted.
+        const elems = new Set();
+        for ( const arg of context.callArgs ) {
+            let descendants;
+            if ( arg instanceof HTMLElement ) {
+                elems.add(arg);
+                descendants = elemQSA.call(arg, 'iframe,frame,object');
+            } else if ( arg instanceof DocumentFragment ) {
+                descendants = fragQSA.call(arg, 'iframe,frame,object');
+            }
+            if ( descendants === undefined ) { continue; }
+            for ( const elem of descendants ) { elems.add(elem); }
+        }
         const r = context.reflect();
-        if ( elems.length === 0 ) { return r; }
+        if ( elems.size === 0 ) { return r; }
         for ( const elem of elems ) {
             try {
                 if ( `${elem.contentWindow}` !== '[object Window]' ) { continue; }
@@ -4081,8 +4103,8 @@ function trustedPreventDomBypass(
                 }
                 if ( targetProp !== '' ) {
                     const chains = targetProp.split(/\s+/);
-                    let me = self, it = elem.contentWindow;
                     for ( let chain of chains ) {
+                        let me = self, it = elem.contentWindow;
                         for (;;) {
                             const pos = chain.indexOf('.');
                             if ( pos === -1 ) { break; }
@@ -4093,7 +4115,17 @@ function trustedPreventDomBypass(
                         it[chain] = me[chain];
                     }
                 } else {
-                    Object.defineProperty(elem, 'contentWindow', { value: self });
+                    // Hand out the parent context only while the embedded
+                    // context is same-origin (i.e. usable for a bypass); once
+                    // it has navigated cross-origin, give back the real one so
+                    // that legitimate embeds (postMessage etc.) keep working.
+                    const realWin = elem.contentWindow;
+                    Object.defineProperty(elem, 'contentWindow', {
+                        get() {
+                            try { void realWin.location.href; } catch { return realWin; }
+                            return self;
+                        },
+                    });
                 }
                 safe.uboLog(logPrefix, 'Bypass prevented');
             } catch {
@@ -4170,7 +4202,7 @@ function trustedReplaceArgument(
         const argAfter = replacer(argBefore);
         if ( argAfter !== argBefore ) {
             setArg(context, argAfter);
-            safe.uboLog(logPrefix, `Replaced argument:\nBefore: ${JSON.stringify(argBefore)}\nAfter: ${argAfter}`);
+            safe.uboLog(logPrefix, 'Replaced argument:\nBefore:', argBefore, '\nAfter:', argAfter);
         }
         return context.reflect();
     });
@@ -4532,7 +4564,7 @@ function xmlPrune(
     });
 }
 
-function zeta_468840637186442291befdb1ceda00f6() { // fingerprint2.js
+function zeta_0118a96ded1b405dab23a79df0b2788e() { // fingerprint2.js
 // Reference:
 // https://github.com/fingerprintjs/fingerprintjs/tree/v2
 
@@ -4569,7 +4601,7 @@ function zeta_468840637186442291befdb1ceda00f6() { // fingerprint2.js
 })();
 }
 
-function zeta_433eeb7406654ed9a8e42d42937162cc() { // google-ima.js
+function zeta_0f8c7a0821f04027831221c1a1cb731a() { // google-ima.js
 'use strict';
 
 
@@ -5198,7 +5230,7 @@ if (!window.google || !window.google.ima || !window.google.ima.VERSION) {
 }
 }
 
-function zeta_8aeb2203159d4ee5a4d55f8de9da3a94() { // nobab2.js
+function zeta_9a5df4f06f784d44abc6338a09e96b86() { // nobab2.js
 (function() {
     'use strict';
     const script = document.currentScript;
@@ -5222,7 +5254,7 @@ function zeta_8aeb2203159d4ee5a4d55f8de9da3a94() { // nobab2.js
 })();
 }
 
-function zeta_c87476ab8c46441796126b5ad81ba1ff() { // noeval.js
+function zeta_ce17856e798c4374b0cd582a4ad5d74f() { // noeval.js
 (function() {
     'use strict';
     const log = console.log.bind(console);
@@ -5234,7 +5266,7 @@ function zeta_c87476ab8c46441796126b5ad81ba1ff() { // noeval.js
 })();
 }
 
-function zeta_1645ac3531fe47938c97e8d7501841cd() { // nofab.js
+function zeta_3533c13f33c342d28aeedbf34757235c() { // nofab.js
 (function() {
     'use strict';
     const noopfn = function() {
@@ -5283,7 +5315,7 @@ function zeta_1645ac3531fe47938c97e8d7501841cd() { // nofab.js
 })();
 }
 
-function zeta_d68f8ad7bdc141269a0c196abe78f516() { // popads-dummy.js
+function zeta_0ed03b82d0144d4e8161cf2a064f5570() { // popads-dummy.js
 (function() {
     'use strict';
     delete window.PopAds;
@@ -5342,11 +5374,11 @@ scriptletGlobals.origins = (( ) => {
     return out;
 })();
 
-scriptletGlobals.functionRefs = /* 60 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_468840637186442291befdb1ceda00f6,trustedSetConstant,jsonEditFetchResponse,zeta_c87476ab8c46441796126b5ad81ba1ff,abortOnPropertyWrite,noWebrtc,zeta_1645ac3531fe47938c97e8d7501841cd,zeta_d68f8ad7bdc141269a0c196abe78f516,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,editInboundObject,spoofCSS,zeta_433eeb7406654ed9a8e42d42937162cc,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_8aeb2203159d4ee5a4d55f8de9da3a94];
+scriptletGlobals.functionRefs = /* 60 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_0118a96ded1b405dab23a79df0b2788e,trustedSetConstant,jsonEditFetchResponse,zeta_ce17856e798c4374b0cd582a4ad5d74f,abortOnPropertyWrite,noWebrtc,zeta_3533c13f33c342d28aeedbf34757235c,zeta_0ed03b82d0144d4e8161cf2a064f5570,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,editInboundObject,spoofCSS,zeta_0f8c7a0821f04027831221c1a1cb731a,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_9a5df4f06f784d44abc6338a09e96b86];
 
 /******************************************************************************/
 
 // End of local scope
-})("94d728e6-923f-488b-8f11-a622f68460bc");
+})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
 
 void 0;

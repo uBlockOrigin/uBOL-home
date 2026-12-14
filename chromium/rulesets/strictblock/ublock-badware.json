@@ -1053,5 +1053,6 @@
 {"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^.*[^%.0-9a-z_-]ofv_id=.*?&aff_pub_id=.*?&click_id=.*?&subid1=.*?&subid2=.*","resourceTypes":["main_frame"]},"id":1052,"priority":29},
 {"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^[^:]+:\\/\\/([^:/]+\\.)?changelly\\.com\\..*","resourceTypes":["main_frame"]},"id":1053,"priority":29},
 {"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^https?:\\/\\/cdn\\.discordapp\\.com\\/[^?]*\\/(?:[A-Z][a-z]+SMP.zip|[A-Za-z_]+Mod.zip)(?:\\?|$).*","resourceTypes":["main_frame"]},"id":1054,"priority":29},
-{"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^https?:\\/\\/cdn\\.discordapp\\.com\\/[^?]*\\.(?:jar|mrpack|litemod|mcpack|mcaddon)(?:\\?|$).*","resourceTypes":["main_frame"]},"id":1055,"priority":29}
+{"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^https?:\\/\\/cdn\\.discordapp\\.com\\/[^?]*\\.(?:jar|mrpack|litemod|mcpack|mcaddon)(?:\\?|$).*","resourceTypes":["main_frame"]},"id":1055,"priority":29},
+{"action":{"redirect":{"regexSubstitution":"/strictblock.html#\\0"},"type":"redirect"},"condition":{"regexFilter":"^[^:]+:\\/\\/([^:/]+\\.)?techsequire\\.com\\/getter\\.php.*","resourceTypes":["main_frame"]},"id":1056,"priority":29}
 ]

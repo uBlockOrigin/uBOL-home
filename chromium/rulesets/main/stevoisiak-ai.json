@@ -98,5 +98,6 @@
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||yandex.com/search/generative_answer"},"id":97,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||yandex.ru/search/generative_answer"},"id":98,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||api.yep.com/summary_v3"},"id":99,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["script"],"urlFilter":"||widget.kapa.ai/kapa-widget.bundle.js"},"id":100,"priority":10}
+{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["script"],"urlFilter":"||widget.kapa.ai/kapa-widget.bundle.js"},"id":100,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.eurostarshotels.co.uk"],"resourceTypes":["script"],"urlFilter":"||guido.holaguest.ai/loader.js"},"id":101,"priority":10}
 ]
