@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 2 */ ["","6,0,1,2"];
+    const arglists = /* 2 */ ["","7,0,1,2"];
     const args = /* 3 */ ["body","oncontextmenu",""];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

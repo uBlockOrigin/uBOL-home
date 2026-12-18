@@ -69,5 +69,38 @@
  },
  "id": 4,
  "priority": 10
+},
+{
+ "action": {
+  "type": "block"
+ },
+ "condition": {
+  "initiatorDomains": [
+   "feber.se",
+   "tjock.se"
+  ],
+  "regexFilter": "\\.se\\/[a-z]+\\/[a-z]+\\/[a-z]+",
+  "resourceTypes": [
+   "script"
+  ]
+ },
+ "id": 5,
+ "priority": 10
+},
+{
+ "action": {
+  "type": "block"
+ },
+ "condition": {
+  "initiatorDomains": [
+   "namnmarkning.se"
+  ],
+  "regexFilter": "wp-content\\/uploads\\/[a-f0-9]+\\/dist",
+  "resourceTypes": [
+   "script"
+  ]
+ },
+ "id": 6,
+ "priority": 10
 }
 ]

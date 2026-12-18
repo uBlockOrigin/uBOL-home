@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 22 */ ["3","8","11","2","11","12","15","11","4","5","6","13","6","10","7","15","9","8","14","8","11","1"];
+        const arglistRefs = /* 22 */ ["3","9","12","2","12","13","15","12","5","6","7","14","7","11","8","15","10","9","4","9","12","1"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,8 +123,8 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 16 */ ["","13,0,1,2","13,3","13,4","13,5","7","1,6,7","1,6,8","1,6,9","1,6,10","1,6,11","1,6,12","1,6,13,14,15","1,6,16","13,17,1,2","15,18,19"];
-    const args = /* 20 */ ["ad","div","stay","content-wrap","content-wrap|wrap-all","t480","script","/decodeURIComponent\\(escape|fairAdblock/","__PEX__","adblock","hargamenu","modalAdsPopup","popupUrl","replaceState","condition","shope.ee","showModal","kamucurang|kamucurang-fader","showAds","-32767"];
+    const arglists = /* 16 */ ["","13,0,1,2","13,3","13,4","13,5,1,2","13,6","6","1,7,8","1,7,9","1,7,10","1,7,11","1,7,12","1,7,13","1,7,14,15,16","1,7,17","15,18,19"];
+    const args = /* 20 */ ["ad","div","stay","content-wrap","content-wrap|wrap-all","kamucurang|kamucurang-fader","t480","script","/decodeURIComponent\\(escape|fairAdblock/","__PEX__","adblock","hargamenu","modalAdsPopup","popupUrl","replaceState","condition","shope.ee","showModal","showAds","-32767"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
         if ( ref < 0 ) { continue; }
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

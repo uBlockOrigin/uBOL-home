@@ -84,6 +84,7 @@
 {"action":{"type":"block"},"condition":{"excludedInitiatorDomains":["luckypatchers.com"],"requestDomains":["luckypatcherwin.com"]},"id":83,"priority":10},
 {"action":{"type":"block"},"condition":{"requestDomains":["top"],"urlFilter":"||jb*img.top^"},"id":84,"priority":10},
 {"action":{"type":"block"},"condition":{"excludedRequestDomains":["fitgirl-repacks.site"],"resourceTypes":["script","stylesheet","sub_frame","xmlhttprequest"],"urlFilter":"||fitgirl-repacks."},"id":85,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||webenvysolutions.com/composer.php"},"id":86,"priority":10},
 {"action":{"type":"block"},"condition":{"excludedInitiatorDomains":["libretube.dev"],"requestDomains":["libretubeapk.com"],"resourceTypes":["main_frame"]},"id":87,"priority":10},
 {"action":{"type":"block"},"condition":{"excludedInitiatorDomains":["luckypatchers.com"],"requestDomains":["luckypatcherwin.com"],"resourceTypes":["main_frame"]},"id":88,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"thirdParty","requestDomains":["cloudproxy.digital"],"resourceTypes":["xmlhttprequest"]},"id":89,"priority":10},

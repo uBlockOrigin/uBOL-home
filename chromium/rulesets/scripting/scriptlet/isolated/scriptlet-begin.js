@@ -1616,11 +1616,11 @@ scriptletGlobals.origins = (( ) => {
     return out;
 })();
 
-scriptletGlobals.functionRefs = /* 22 */ [replaceNodeText,removeNodeText,trustedCreateHTML,trustedSetAttr,trustedSetLocalStorageItem,setLocalStorageItem,setAttr,preventRefresh,setCookie,removeCookie,trustedSetCookie,hrefSanitizer,trustedClickElement,removeClass,trustedSetSessionStorageItem,setSessionStorageItem,closeWindow,trustedSetCookieReload,preventNavigation,multiup,setCookieReload,preventDialog];
+scriptletGlobals.functionRefs = /* 22 */ [replaceNodeText,removeNodeText,trustedCreateHTML,trustedSetAttr,trustedSetLocalStorageItem,setLocalStorageItem,preventRefresh,setAttr,setCookie,removeCookie,trustedSetCookie,hrefSanitizer,trustedClickElement,removeClass,trustedSetSessionStorageItem,setSessionStorageItem,closeWindow,trustedSetCookieReload,preventNavigation,multiup,setCookieReload,preventDialog];
 
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

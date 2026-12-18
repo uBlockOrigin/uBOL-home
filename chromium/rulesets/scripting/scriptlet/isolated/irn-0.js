@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 23 */ ["","1,0,1","11,2,3","11,4,5","1,0,6","1,0,7","1,0,8","1,0,9","5,10,11","6,12,13,14","9,15","1,0,16","1,0,17","1,0,18","9,19","1,0,20","11,21,22","5,23,11","15,24,11","11,25,26","11,27,28","11,29,30","11,31,5"];
+    const arglists = /* 23 */ ["","1,0,1","11,2,3","11,4,5","1,0,6","1,0,7","1,0,8","1,0,9","5,10,11","7,12,13,14","9,15","1,0,16","1,0,17","1,0,18","9,19","1,0,20","11,21,22","5,23,11","15,24,11","11,25,26","11,27,28","11,29,30","11,31,5"];
     const args = /* 32 */ ["script","document.oncontextmenu =","a[href^=\"/goto/\"]","?url -base64","a[href^=\"https://hamtamovie.nl/dl/?url=\"]","?url","document.oncontextmenu=","/popTimes_|document\\.onkeydown|'contextmenu'/","window.location=","displayCountryInConsole","VisitedCompanies","$remove$","img[data-src]","src","[data-src]","tracker_visitor_id","popTimes_","ad.setAttribute","showScrollAlert","/captcha_key|last_file|_scrs_/","Event.MOUSEDOWN","a[href^=\"https://l.vrgl.ir/r?\"][href*=\"&l=http\"]","?l","videoPlayedCount","videoWatchCount","a[href^=\"/api/click?dest=\"]","?dest -base64","a[href^=\"https://offerdaily.ir/index.php?do=go&url=\"]","?url -base64 ?b64 -base64","a[href^=\"https://dgkl.io/api/v1/Click/b/\"][href*=\"?b64=\"]","?b64 -base64","a[data-original-url]"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

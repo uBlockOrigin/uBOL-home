@@ -46,7 +46,7 @@ const $hasRegexes$ = false;
 const todo = new Set();
 
 if ( $hasHostnames$ ) {
-    const scriptletHostnames = /* 15 */ ["4hu.tv","iyf.tv","9xav.cc","kubb.tv","yfsp.tv","subhd.com","aiyifan.tv","d44t95.com","g655p8.com","jmcomic1.me","xl02.com.de","nb.zol.com.cn","noslocker.com","peachring.com","phone-book.tw"];
+    const scriptletHostnames = /* 16 */ ["4hu.tv","iyf.tv","9xav.cc","kubb.tv","yfsp.tv","subhd.com","32y9de.com","aiyifan.tv","d44t95.com","g655p8.com","jmcomic1.me","xl02.com.de","nb.zol.com.cn","noslocker.com","peachring.com","phone-book.tw"];
     const collectArglistRefIndices = (out, hn, r) => {
         let l = 0, i = 0, d = 0;
         let candidate = '';
@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 15 */ ["5","2","3","2","2","4","2","5","5","1","8","10","7","6","9"];
+        const arglistRefs = /* 16 */ ["10","2","3","2","2","4","10","2","10","10","1","7","9","6","5","8"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,8 +123,8 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 11 */ ["","1,0,1","13,2,3","13,4,5","15,6,7","5,8,9","13,10,11","1,12,13","8,14,7","1,12,15","8,16,7"];
-    const args = /* 17 */ ["#text","中間廣告","publicplay","#main-player","q-body--prevent-scroll","body","hassession","1","/^__ad/","$remove$","hv-pending","html","script","/navigator\\.platform|new Function/","closeAd","yumayishop","getIsToJd"];
+    const arglists = /* 11 */ ["","1,0,1","13,2,3","13,4,5","15,6,7","13,8,9","1,10,11","8,12,7","1,10,13","8,14,7","5,15,16"];
+    const args = /* 17 */ ["#text","中間廣告","publicplay","#main-player","q-body--prevent-scroll","body","hassession","1","hv-pending","html","script","/navigator\\.platform|new Function/","closeAd","yumayishop","getIsToJd","/^__ad/","$remove$"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
         if ( ref < 0 ) { continue; }
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

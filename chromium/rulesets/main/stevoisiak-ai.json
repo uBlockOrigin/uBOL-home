@@ -99,5 +99,11 @@
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||yandex.ru/search/generative_answer"},"id":98,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||api.yep.com/summary_v3"},"id":99,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["script"],"urlFilter":"||widget.kapa.ai/kapa-widget.bundle.js"},"id":100,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["www.eurostarshotels.co.uk"],"resourceTypes":["script"],"urlFilter":"||guido.holaguest.ai/loader.js"},"id":101,"priority":10}
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.eurostarshotels.co.uk"],"resourceTypes":["script"],"urlFilter":"||guido.holaguest.ai/loader.js"},"id":101,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["search.yahoo.com"],"urlFilter":"||search.yahoo.com/ajaxai^"},"id":102,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.youtube.com"],"urlFilter":"||www.youtube.com/youtubei/v1/streaming_search^"},"id":103,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["aws.amazon.com"],"resourceTypes":["script"],"urlFilter":"||chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev/*/chatbot.js"},"id":104,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.realtor.com"],"resourceTypes":["script"],"urlFilter":"||www.realtor.com/assets/real-answers/prod/*/onsite-chat.js"},"id":105,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.br.de"],"resourceTypes":["sub_frame"],"urlFilter":"||embeds-br24.br.de/v2/embed/module/1543433"},"id":106,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.theverge.com"],"resourceTypes":["script"],"urlFilter":"||trinitymedia.ai/player/"},"id":107,"priority":40}
 ]

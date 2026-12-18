@@ -424,6 +424,7 @@
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["hardware.info"],"urlFilter":"||content.hwigroup.net/images^"},"id":423,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["tweakers.net"],"urlFilter":"||aa.tweakers.nl/json"},"id":424,"priority":30},
 {"action":{"type":"block"},"condition":{"urlFilter":"||waldnet.nl/assets/js/abd.js"},"id":425,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["hagelandactueel.be"],"urlFilter":"||storage.pubble.cloud/assets/static/js/pubble/pubble.serve.min.js"},"id":426,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["goplay.be","play.tv"],"urlFilter":"||dai.google.com/ondemand/dash/content/*/time-events.json"},"id":427,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["vtm.be"],"urlFilter":"||videoplayer.dpgmedia.net/*/ad_smartads_.js"},"id":428,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["vtm.be"],"urlFilter":"||videoplayer.persgroep.be/*/ad_smartads_.js"},"id":429,"priority":30},

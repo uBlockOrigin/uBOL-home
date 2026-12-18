@@ -1032,10 +1032,6 @@ function disableNewtabLinks() {
     }, { capture: true });
 }
 
-function editInboundObject(propChain = '', argPos = '', jsonq = '') {
-    editInboundObjectFn(false, propChain, argPos, jsonq);
-}
-
 function editInboundObjectFn(
     trusted = false,
     propChain = '',
@@ -4564,7 +4560,7 @@ function xmlPrune(
     });
 }
 
-function zeta_0118a96ded1b405dab23a79df0b2788e() { // fingerprint2.js
+function zeta_611adcf3381142a59c6b77b47253bcf3() { // fingerprint2.js
 // Reference:
 // https://github.com/fingerprintjs/fingerprintjs/tree/v2
 
@@ -4601,7 +4597,7 @@ function zeta_0118a96ded1b405dab23a79df0b2788e() { // fingerprint2.js
 })();
 }
 
-function zeta_0f8c7a0821f04027831221c1a1cb731a() { // google-ima.js
+function zeta_ea826f4d66d94eeca930f04e8d5824c2() { // google-ima.js
 'use strict';
 
 
@@ -5230,7 +5226,7 @@ if (!window.google || !window.google.ima || !window.google.ima.VERSION) {
 }
 }
 
-function zeta_9a5df4f06f784d44abc6338a09e96b86() { // nobab2.js
+function zeta_737e335f56e04cf298b36cbb9af02dd6() { // nobab2.js
 (function() {
     'use strict';
     const script = document.currentScript;
@@ -5254,7 +5250,7 @@ function zeta_9a5df4f06f784d44abc6338a09e96b86() { // nobab2.js
 })();
 }
 
-function zeta_ce17856e798c4374b0cd582a4ad5d74f() { // noeval.js
+function zeta_2633b2515b11424a93ced4f464ffeb9d() { // noeval.js
 (function() {
     'use strict';
     const log = console.log.bind(console);
@@ -5266,7 +5262,7 @@ function zeta_ce17856e798c4374b0cd582a4ad5d74f() { // noeval.js
 })();
 }
 
-function zeta_3533c13f33c342d28aeedbf34757235c() { // nofab.js
+function zeta_829b2448e7e6465ca213eb94fb29ea73() { // nofab.js
 (function() {
     'use strict';
     const noopfn = function() {
@@ -5315,7 +5311,7 @@ function zeta_3533c13f33c342d28aeedbf34757235c() { // nofab.js
 })();
 }
 
-function zeta_0ed03b82d0144d4e8161cf2a064f5570() { // popads-dummy.js
+function zeta_9a5e5ed881694ea78d9ba92790b4754b() { // popads-dummy.js
 (function() {
     'use strict';
     delete window.PopAds;
@@ -5374,11 +5370,11 @@ scriptletGlobals.origins = (( ) => {
     return out;
 })();
 
-scriptletGlobals.functionRefs = /* 60 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_0118a96ded1b405dab23a79df0b2788e,trustedSetConstant,jsonEditFetchResponse,zeta_ce17856e798c4374b0cd582a4ad5d74f,abortOnPropertyWrite,noWebrtc,zeta_3533c13f33c342d28aeedbf34757235c,zeta_0ed03b82d0144d4e8161cf2a064f5570,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,editInboundObject,spoofCSS,zeta_0f8c7a0821f04027831221c1a1cb731a,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_9a5df4f06f784d44abc6338a09e96b86];
+scriptletGlobals.functionRefs = /* 59 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_611adcf3381142a59c6b77b47253bcf3,trustedSetConstant,jsonEditFetchResponse,zeta_2633b2515b11424a93ced4f464ffeb9d,abortOnPropertyWrite,noWebrtc,zeta_829b2448e7e6465ca213eb94fb29ea73,zeta_9a5e5ed881694ea78d9ba92790b4754b,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,spoofCSS,zeta_ea826f4d66d94eeca930f04e8d5824c2,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_737e335f56e04cf298b36cbb9af02dd6];
 
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

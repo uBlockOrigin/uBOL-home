@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 35 */ ["","1,0,1","1,0,2","5,3,4","8,5,6","8,7,8","8,9,6","15,10,6","5,10,6","1,0,11","8,12,13","8,14,6","11,15,16,17","5,18,19","8,20,13","8,21,13","20,22,6","8,23,6","11,24,16,25","13,26,27","13,28,29","8,14,19","8,30,6","7","11,31,32","11,33,34,25","15,35,6","6,36,37,38","6,39,40,41","5,42,4","15,43,44","6,45,46,13","1,0,47","1,0,48","8,49,6"];
+    const arglists = /* 35 */ ["","1,0,1","1,0,2","5,3,4","8,5,6","8,7,8","8,9,6","15,10,6","5,10,6","1,0,11","8,12,13","8,14,6","11,15,16,17","5,18,19","8,20,13","8,21,13","20,22,6","8,23,6","11,24,16,25","13,26,27","13,28,29","8,14,19","8,30,6","6","11,31,32","11,33,34,25","15,35,6","7,36,37,38","7,39,40,41","5,42,4","15,43,44","7,45,46,13","1,0,47","1,0,48","8,49,6"];
     const args = /* 50 */ ["script","lockScreen","/_adBlockDetectorExecuted|checkForbiddenBrowsers/","/^adblock/","$remove$","unlock","1","modalVisited","true","adsCompleted","finalReloadDone","modifiedParagraphs.add","force_ad","2","visited","a[href^=\"https://adesampa.com.br/\"]","[href]","removeParam","last_ads","yes","Ads","clicked_ads","adtura","modal_promo",".download-links a[href^=\"https://unlock.uberxviral.com/#\"]","base64decode","_theme-banner-upper","html","bgPartners2019",".videoContainer > div.beachPartners + div","CLI_02_Dxxxxxxxxxxxxxxx","a[href*=\"://ouo.io/\"]","?s","a[href^=\"https://seriesmp4.club/dl/?go=aHR0c\"]","?go","yan_hero_ad_shown","a.reward_ads[data-url]","href","[data-url]","iframe[data-src]","src","[data-src]","adwallLocked","nf_done_clicks_v3_new","3","a[data-stream][target=\"_blank\"]","data-clicks","ads-popup","url_popup","player"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("a05782b8-d754-4cc6-bab1-a2aa122effc5");
+})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
 
 void 0;

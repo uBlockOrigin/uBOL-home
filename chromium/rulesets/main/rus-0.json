@@ -5448,7 +5448,7 @@
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["kapriz.tv"],"resourceTypes":["script"],"urlFilter":"||recreativ.ru/rcode."},"id":5447,"priority":30},
 {"action":{"type":"block"},"condition":{"urlFilter":"||film.ru/themes/filmru_desk/img/okko/"},"id":5448,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||amd.online/templates/*/popup/"},"id":5449,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||yummyani.me/assets/adblock"},"id":5450,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["yummy-ani.me","yummyani.me"],"urlFilter":"/assets/adblock"},"id":5450,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["fitnesspartner.ru"],"resourceTypes":["script"],"urlFilter":"||s0.2mdn.net/ads/studio/enabler.js|"},"id":5451,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["sbis.ru"],"resourceTypes":["script","xmlhttprequest"],"urlFilter":"||sbis.ru/*/adv1.min.tmpl"},"id":5452,"priority":30},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["chelseafc.com","downdetector.ru","www.aport.ru"],"resourceTypes":["script"],"urlFilter":"||securepubads.g.doubleclick.net/gpt/pubads_impl_*.js"},"id":5453,"priority":30},
@@ -6025,9 +6025,10 @@
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||vgtimes.ru/*?zones="},"id":6024,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||liveball.*/vast"},"id":6025,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/endpoints/materials/otvetai*."},"id":6026,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["media"],"urlFilter":"/plugins/kinobalancer/assets/front/vdeos/otvetai"},"id":6027,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||amd.online/templates/*/js/omega-banner.js"},"id":6027,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/*/ad_banner_"},"id":6028,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/images/blg."},"id":6029,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||russianfood.com/rt/rt_all.js"},"id":6030,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/akod0p?"},"id":6031,"priority":10}
+{"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["media"],"urlFilter":"/plugins/kinobalancer/assets/front/*/otvetai"},"id":6031,"priority":10},
+{"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["xmlhttprequest"],"urlFilter":"/papk1bctlkst?"},"id":6032,"priority":10}
 ]

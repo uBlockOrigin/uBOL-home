@@ -1466,5 +1466,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||ya.ru/adfox/"},"id":1465,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/.s/src/adv_scripts/"},"id":1466,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||nikvesti.com/admin/advertisment/"},"id":1467,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||vgtimes.*/d/s?zones="},"id":1468,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||vgtimes.*/d/s?zones="},"id":1468,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"/endpoints/materials/otvetai/"},"id":1469,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["media"],"urlFilter":"/wp-content/plugins/kinobalancer/assets/front/*/otvetai*.mp4^"},"id":1470,"priority":10}
 ]

@@ -445,5 +445,9 @@
 {"action":{"type":"block"},"condition":{"domainType":"thirdParty","excludedRequestDomains":["facebook.net"],"initiatorDomains":["versmuzica.ro"],"resourceTypes":["script"]},"id":444,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||financiarpress.ro/wp-content/uploads/2026/07/garanta*.png"},"id":445,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||curier.ro/wp-content/uploads/2024/04/hotel_360x300*.jpg"},"id":446,"priority":10},
-{"action":{"type":"block"},"condition":{"domainType":"thirdParty","initiatorDomains":["e-porno.ro"],"resourceTypes":["script"]},"id":447,"priority":10}
+{"action":{"type":"block"},"condition":{"domainType":"thirdParty","initiatorDomains":["e-porno.ro"],"resourceTypes":["script"]},"id":447,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||dej24.ro/wp-content/uploads/*/banner"},"id":448,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||sp-ao.shortpixel.ai/*.infodej.ro*webp"},"id":449,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||dej24.ro/*.gif"},"id":450,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||dejeanul.ro/*.gif"},"id":451,"priority":10}
 ]
