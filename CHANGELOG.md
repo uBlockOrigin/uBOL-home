@@ -1,3 +1,15 @@
+- Updated filter lists
+
+----------
+
+### 2026.1218.1630
+
+- Updated filter lists
+
+----------
+
+### 2026.1214.1444
+
 - [Enable user script messaging when user scripts are registered](https://github.com/gorhill/uBlock/commit/7985217429) by @rigaz29 <https://github.com/rigaz29>
 - [Do not let `cssAPI.insert()` throw when messaging is unavailable](https://github.com/gorhill/uBlock/commit/e3b69abe71) by @rigaz29 <https://github.com/rigaz29>
 - [[picker] Do not use `crypto.raondomUUID()` for random attribute name](https://github.com/gorhill/uBlock/commit/fbdfcc8524)
