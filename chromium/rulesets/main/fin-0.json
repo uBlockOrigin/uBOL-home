@@ -79,7 +79,7 @@
 {"action":{"redirect":{"extensionPath":"/web_accessible_resources/noop-0.1s.mp3"},"type":"redirect"},"condition":{"initiatorDomains":["totalvene.fi"],"resourceTypes":["media"],"urlFilter":"/adverts/*.mp4"},"id":78,"priority":11},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["ampparit.com"],"resourceTypes":["sub_frame"],"urlFilter":"||nettiauto.com/en/ampparitbanner*.php"},"id":79,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["oma.posti.fi"],"requestDomains":["service.force.com"]},"id":80,"priority":30},
-{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["caid"]}}},"type":"redirect"},"condition":{"resourceTypes":["image","main_frame","sub_frame","xmlhttprequest"],"urlFilter":"||v.fwmrm.net/ad/g/1*^caid="},"id":81},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["caid"]}}},"type":"redirect"},"condition":{"resourceTypes":["script"],"urlFilter":"||v.fwmrm.net/ad/g/*nelonen*^caid="},"id":81,"priority":31},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["elisa.fi"],"requestDomains":["conductrics.com"],"resourceTypes":["script"]},"id":82,"priority":30},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["stadissa.fi"],"resourceTypes":["image"],"urlFilter":"||stadissa.fi/images/stadissa/ads/*.jpg"},"id":83,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["elmotv.com"],"requestDomains":["noste-cdn.relevant-digital.com"],"resourceTypes":["script"]},"id":84,"priority":10},

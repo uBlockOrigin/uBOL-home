@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 18 */ ["","14,0","27,1","14,2","14,3","14,4","17,5","11,6,7","11,8,7","7,9,10","22,11","22,12","22,13","18,14","7,15","14,16","14,17","7,18"];
+    const arglists = /* 18 */ ["","14,0","28,1","14,2","14,3","14,4","17,5","11,6,7","11,8,7","7,9,10","22,11","22,12","22,13","18,14","7,15","14,16","14,17","7,18"];
     const args = /* 19 */ ["_waitingAuth0Counter","/onGatedSignupPopupTrigger|zippia-popup/","premiumShown","window.loginStateChange.subscribe","custom-modal-create-account-link","defaultbackgroundimg","document.oncontextmenu","noopFunc","document.onmousedown","overlay.bottomSheetOverlayRenderer","overlay.bottomSheetOverlayRenderer.displayImmediately","scroll","/^(mouseout|mouseleave)$/","mouseleave","oncontextmenu|onselectstart|ondragstart|oncopy|oncut|onpaste|onbeforecopy","playerResponse.messages.[].youThereRenderer messages.[].youThereRenderer","isOpen","loginModal","ads.[].imageUrl"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

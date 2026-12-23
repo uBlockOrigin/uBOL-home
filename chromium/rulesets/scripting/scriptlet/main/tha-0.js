@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 7 */ ["","17,0","11,1,2","7,3","26,4,5,6","18,7,8","26,9,10"];
+    const arglists = /* 7 */ ["","17,0","11,1,2","7,3","27,4,5,6","18,7,8","27,9,10"];
     const args = /* 11 */ ["open","adSettings","[]","MU_ads","#close_preload","1000","0","style",".viddeo > .video__","กดเพื่อดูหนัง","*"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

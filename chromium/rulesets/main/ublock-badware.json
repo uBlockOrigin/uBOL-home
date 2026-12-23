@@ -96,7 +96,6 @@
 {"action":{"type":"block"},"condition":{"domainType":"thirdParty","resourceTypes":["sub_frame"],"urlFilter":"/landing/windows.html?src="},"id":95,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["media"],"urlFilter":"/images/script.mp3|"},"id":96,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["media"],"urlFilter":"/images/bip.mp3|"},"id":97,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||github.io/*/before.js"},"id":98,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||vercel.app/js/flscn.js"},"id":99,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||github.io/*/fullscreen.js"},"id":100,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||ondigitalocean.app/esc.js"},"id":101,"priority":10},

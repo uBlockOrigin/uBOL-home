@@ -344,6 +344,7 @@
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["rssRedirect"]}}},"type":"redirect"},"condition":{"requestDomains":["eghtesadnews.com"],"resourceTypes":["image","main_frame","sub_frame","xmlhttprequest"],"urlFilter":"^rssRedirect="},"id":343},
 {"action":{"type":"block"},"condition":{"urlFilter":"||takvim.tj/animation/adv_top_slide^"},"id":344,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||biz.varzesh3.ir/vast^"},"id":345,"priority":10},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["torob_clid"]}}},"type":"redirect"},"condition":{"resourceTypes":["image","main_frame","sub_frame","xmlhttprequest"],"urlFilter":"^torob_clid="},"id":346},
 {"action":{"type":"block"},"condition":{"resourceTypes":["script","stylesheet","xmlhttprequest"],"urlFilter":"||kilipo.com/themes/vidplay/player/plugins/ads^"},"id":347,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["script","stylesheet","xmlhttprequest"],"urlFilter":"||kilipo.com/themes/vidplay/player/plugins/vast^"},"id":348,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["script","stylesheet"],"urlFilter":"||aparat.com/static/vendor/dox"},"id":349,"priority":10},

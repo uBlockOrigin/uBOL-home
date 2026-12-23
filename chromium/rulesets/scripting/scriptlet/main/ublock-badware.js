@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 18 */ ["","22,0,1","22,2,3","22,4,5","12,6,7,8","32,9","12,10,11","12,12,13","12,14,15","12,14,16","23,17,18","37,19","12,14,20","16,21,22,23,24,25","12,26,27","23,28,29","23,30,31","37,7"];
+    const arglists = /* 18 */ ["","22,0,1","22,2,3","22,4,5","12,6,7,8","24,9","12,10,11","12,12,13","12,14,15","12,14,16","23,17,18","37,19","12,14,20","16,21,22,23,24,25","12,26,27","23,28,29","23,30,31","37,7"];
     const args = /* 32 */ ["DOMContentLoaded","fullscreenEnabled","beforeunload","/[Ww]orker/","mousemove","loadSecret","fetch","_0x","/^data:/","ai_front","document.createElement",".onerror","String.prototype.toLowerCase","Contract","atob","Uint8Array","new","Function","/bxslider|wow/","tigervip2","new Function(atob(","String.prototype.includes","0","undefined","condition","/^checkout$/","WebSocket","event.data","XMLHttpRequest","/wp-content","Array.prototype.indexOf","isWin"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

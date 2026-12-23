@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 73 */ ["25,31","33,35","23","9","33","8","33","7","9","2","33","33","33","33","6","33","33","2","33","27","33","33","33","20","4,33","18,34","26","20","1","33","33","29","3","28","33","22,29","33","33","9","17,33","29","33","33","30","33","33","15","32","33","16","10","33","21","29","9","14","33","13","33","12,33","33","5,33","19","27,33","33","11","9","9","22","24","33","2","33"];
+        const arglistRefs = /* 73 */ ["25,31","33,35","23","9","33","8","33","7","9","2","33","33","33","33","6","33","33","2","33","27","33","33","33","20","4,33","18,34","26","20","1","33","33","29","3","28","33","22,29","33","33","9","17,33","29","33","33","30","33","33","15","32","33","16","10","33","21","29","9","14,33","33","13","33","12,33","33","5,33","19","27,33","33","11","9","9","22","24","33","2","33"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 36 */ ["","12,0,1","17,2","32,3","12,4","12,5,6","12,7","12,8,9","12,10,11,12","22","22,13,14","22,13,15","22,13,16","22,13,17","22,18","22,19,20","17,21","17,22","32,23","32,24","32,25","23,26,27","26","15,28","15,6","15,29","15,30","13,31","38","37,32","37,33","14,34","14,35,36","10","18,37,38,39","11,40,41"];
+    const arglists = /* 36 */ ["","12,0,1","17,2","24,3","12,4","12,5,6","12,7","12,8,9","12,10,11,12","22","22,13,14","22,13,15","22,13,16","22,13,17","22,18","22,19,20","17,21","17,22","24,23","24,24","24,25","23,26,27","27","15,28","15,6","15,29","15,30","13,31","38","37,32","37,33","14,34","14,35,36","10","18,37,38,39","11,40,41"];
     const args = /* 42 */ ["Math.random","arv_24","SGPB_POPUP_PARAMS","MutationObserver","checkAdsStatus","document.querySelector","adsbygoogle","chp_ads_blocker_detector","document.addEventListener","window.open","getComputedStyle","","cpm","click","linkOpened","player.seeking","popMagic","tampilkanUrl","contextmenu","load","/adblock/i","LieDetector","ujiPopups","HTMLAnchorElement.prototype.target","ai_front","document.body.innerHTML","document.createElement","/runBreak|runAd/","ads.google.com","clarity.ms","trafficbass.com","googlesyndication","/chp_?ad/","ads","console","location.href","3000","target",".pagination a","end stay","bait_b3j4hu231","true"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

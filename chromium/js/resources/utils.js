@@ -82,7 +82,7 @@ export function trapPropertyFn(propChain, handler, options = {}) {
             if ( entry === undefined ) { return; }
             let r = entry.value;
             for ( const desc of entry.stack ) {
-                try { r = desc.get(); } catch (e) {
+                try { r = desc.get.call(owner); } catch (e) {
                     if ( entry.canThrow ) { throw e; }
                 }
             }
@@ -93,7 +93,7 @@ export function trapPropertyFn(propChain, handler, options = {}) {
             if ( entry === undefined ) { return; }
             entry.value = value;
             for ( const desc of entry.stack ) {
-                try { desc.set(value); } catch (e) {
+                try { desc.set.call(owner, value); } catch (e) {
                     if ( entry.canThrow ) { throw e; }
                 }
             }
@@ -332,7 +332,7 @@ export function sleepFn(ms = 0) {
         return new Promise(resolve => {
             self.requestAnimationFrame(resolve);
         });
-    }
+    };
     const until = Date.now() + ms;
     const sleep = async resolve => {
         do {
@@ -371,7 +371,7 @@ export function lookupElementsFn(directive, until = 0) {
                 }
             }
             return out;
-        }
+        };
         lookupElementsFn.querySelectorEx = (selector, context = document) => {
             const pos = selector.indexOf(' >>> ');
             if ( pos === -1 ) {

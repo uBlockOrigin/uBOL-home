@@ -123,7 +123,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 35 */ ["","11,0,1","11,2,1","12,3,4","12,5,6","12,7,8","12,7,9","12,10,11","12,10,12","12,3,13","22,14,15","23,16,17","23,12,18","23,7,19","8,20","14,15","11,12,21","11,22,23","11,24,25","41,26,27","18,28,29,30","18,31,32,30","18,31,33,30","32,34","12,10,35","15,36","13,36","11,37,38","11,39,21","13,40","11,41,42","11,43,42","22,44,45","11,46,21","11,47,21"];
+    const arglists = /* 35 */ ["","11,0,1","11,2,1","12,3,4","12,5,6","12,7,8","12,7,9","12,10,11","12,10,12","12,3,13","22,14,15","23,16,17","23,12,18","23,7,19","8,20","14,15","11,12,21","11,22,23","11,24,25","41,26,27","18,28,29,30","18,31,32,30","18,31,33,30","24,34","12,10,35","15,36","13,36","11,37,38","11,39,21","13,40","11,41,42","11,43,42","22,44,45","11,46,21","11,47,21"];
     const args = /* 48 */ ["Navigator.prototype.globalPrivacyControl","false","navigator.globalPrivacyControl","document.getElementsByTagName","gtm.js","setTimeout","succeedscene.com","decodeURI","QS02","/Array\\.isArray.+?\\.unshift|\\|pubads|blocker/","document.createElement","__apNoHold","admiral",".pubads","/load|error/",",G=null),clearTimeout(K),!","HTMLElement.prototype.insertBefore","/[A-Z] .+chunks\\/\\d{4}\\./",".js?","/(?=^(?!.*\\.js))/","..props.children.*[?.key==\"admiral-script\"]","noopFunc","gnt.x.adm","","admrlWpJsonP","emptyObj","*","/-logo\\.svg/i","class","div[style*=visibility]","stay","style","body[style*=overflow]","html[style*=overflow]","tmx_profiling_started","keen-tracking","stella","ncbi.sg","{}","ncbi.sg.ping","/i/api/1.1/flow/viewer.json","OfflineAudioContext","undefined","navigator.bluetooth","mouseup","sendClickEvent","executeImpressionTicketTracking","initHomesTracking"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

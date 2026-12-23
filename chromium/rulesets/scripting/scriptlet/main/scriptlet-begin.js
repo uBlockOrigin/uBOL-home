@@ -3963,7 +3963,7 @@ function trapPropertyFn(propChain, handler, options = {}) {
             if ( entry === undefined ) { return; }
             let r = entry.value;
             for ( const desc of entry.stack ) {
-                try { r = desc.get(); } catch (e) {
+                try { r = desc.get.call(owner); } catch (e) {
                     if ( entry.canThrow ) { throw e; }
                 }
             }
@@ -3974,7 +3974,7 @@ function trapPropertyFn(propChain, handler, options = {}) {
             if ( entry === undefined ) { return; }
             entry.value = value;
             for ( const desc of entry.stack ) {
-                try { desc.set(value); } catch (e) {
+                try { desc.set.call(owner, value); } catch (e) {
                     if ( entry.canThrow ) { throw e; }
                 }
             }
@@ -4560,7 +4560,7 @@ function xmlPrune(
     });
 }
 
-function zeta_611adcf3381142a59c6b77b47253bcf3() { // fingerprint2.js
+function zeta_1cb5126017a145468104803a6ca754d2() { // fingerprint2.js
 // Reference:
 // https://github.com/fingerprintjs/fingerprintjs/tree/v2
 
@@ -4597,7 +4597,7 @@ function zeta_611adcf3381142a59c6b77b47253bcf3() { // fingerprint2.js
 })();
 }
 
-function zeta_ea826f4d66d94eeca930f04e8d5824c2() { // google-ima.js
+function zeta_b86df9141f7c4a99a2da7b5eb15b0bbe() { // google-ima.js
 'use strict';
 
 
@@ -5226,7 +5226,7 @@ if (!window.google || !window.google.ima || !window.google.ima.VERSION) {
 }
 }
 
-function zeta_737e335f56e04cf298b36cbb9af02dd6() { // nobab2.js
+function zeta_4e78d2e715b84a10a52ee39e7b607949() { // nobab2.js
 (function() {
     'use strict';
     const script = document.currentScript;
@@ -5250,7 +5250,7 @@ function zeta_737e335f56e04cf298b36cbb9af02dd6() { // nobab2.js
 })();
 }
 
-function zeta_2633b2515b11424a93ced4f464ffeb9d() { // noeval.js
+function zeta_7e7c3594f6d0469ca9a617675855820f() { // noeval.js
 (function() {
     'use strict';
     const log = console.log.bind(console);
@@ -5262,7 +5262,7 @@ function zeta_2633b2515b11424a93ced4f464ffeb9d() { // noeval.js
 })();
 }
 
-function zeta_829b2448e7e6465ca213eb94fb29ea73() { // nofab.js
+function zeta_23cae8bacec24bde9ae9b38755354f06() { // nofab.js
 (function() {
     'use strict';
     const noopfn = function() {
@@ -5311,7 +5311,7 @@ function zeta_829b2448e7e6465ca213eb94fb29ea73() { // nofab.js
 })();
 }
 
-function zeta_9a5e5ed881694ea78d9ba92790b4754b() { // popads-dummy.js
+function zeta_cfcad0c13ce94ce8a15c8acf23124a69() { // popads-dummy.js
 (function() {
     'use strict';
     delete window.PopAds;
@@ -5370,11 +5370,11 @@ scriptletGlobals.origins = (( ) => {
     return out;
 })();
 
-scriptletGlobals.functionRefs = /* 59 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_611adcf3381142a59c6b77b47253bcf3,trustedSetConstant,jsonEditFetchResponse,zeta_2633b2515b11424a93ced4f464ffeb9d,abortOnPropertyWrite,noWebrtc,zeta_829b2448e7e6465ca213eb94fb29ea73,zeta_9a5e5ed881694ea78d9ba92790b4754b,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,spoofCSS,zeta_ea826f4d66d94eeca930f04e8d5824c2,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_737e335f56e04cf298b36cbb9af02dd6];
+scriptletGlobals.functionRefs = /* 59 */ [trustedEditInboundObject,adjustSetTimeout,jsonPruneFetchResponse,jsonPruneXhrResponse,trustedReplaceXhrResponse,trustedReplaceFetchResponse,trustedPreventDomBypass,jsonPrune,jsonEdit,jsonlEditXhrResponse,noWindowOpenIf,setConstant,abortCurrentScript,preventXhr,preventSetTimeout,preventFetch,trustedReplaceArgument,abortOnPropertyRead,removeAttr,trustedOverrideElementMethod,trustedReplaceOutboundText,trustedSuppressNativeMethod,preventAddEventListener,abortOnStackTrace,abortOnPropertyWrite,trustedPreventFetch,trustedPreventXhr,adjustSetInterval,preventSetInterval,zeta_1cb5126017a145468104803a6ca754d2,trustedSetConstant,jsonEditFetchResponse,zeta_7e7c3594f6d0469ca9a617675855820f,noWebrtc,zeta_23cae8bacec24bde9ae9b38755354f06,zeta_cfcad0c13ce94ce8a15c8acf23124a69,preventRequestAnimationFrame,noEvalIf,preventBab,disableNewtabLinks,trustedJsonEditFetchResponse,preventInnerHTML,editObjectOnSetter,trustedJsonEdit,trustedJsonEditXhrResponse,preventClipboardWrite,jsonEditXhrResponse,xmlPrune,m3uPrune,spoofCSS,zeta_b86df9141f7c4a99a2da7b5eb15b0bbe,alertBuster,preventCanvas,mpegdashPrune,jsonEditFetchRequest,proxyApplyConfig,jsonlEditFetchResponse,evaldataPrune,zeta_4e78d2e715b84a10a52ee39e7b607949];
 
 /******************************************************************************/
 
 // End of local scope
-})("f7257d25-85b0-4dd0-a252-18ffa65318d5");
+})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
 
 void 0;

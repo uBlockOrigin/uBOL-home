@@ -105,5 +105,7 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["aws.amazon.com"],"resourceTypes":["script"],"urlFilter":"||chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev/*/chatbot.js"},"id":104,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.realtor.com"],"resourceTypes":["script"],"urlFilter":"||www.realtor.com/assets/real-answers/prod/*/onsite-chat.js"},"id":105,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.br.de"],"resourceTypes":["sub_frame"],"urlFilter":"||embeds-br24.br.de/v2/embed/module/1543433"},"id":106,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["www.theverge.com"],"resourceTypes":["script"],"urlFilter":"||trinitymedia.ai/player/"},"id":107,"priority":40}
+{"action":{"type":"block"},"condition":{"initiatorDomains":["hollywoodreporter.com","theverge.com","variety.com"],"resourceTypes":["script"],"urlFilter":"||trinitymedia.ai/player/"},"id":107,"priority":40},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.snipp.com"],"resourceTypes":["script"],"urlFilter":"||widget.younet.ai/index.js"},"id":108,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.backmarket.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.backmarket.com/api/shopping-agent/v1/chats"},"id":109,"priority":10}
 ]

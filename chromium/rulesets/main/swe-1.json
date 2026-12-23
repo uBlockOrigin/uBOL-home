@@ -178,7 +178,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"/blogs/log_pageview"},"id":177,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["nordiskskog.se"],"urlFilter":"/bnrimg"},"id":178,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["autoteknik.net","butikstrender.se","byggforum.net","byggteknik.org","entreprenoren.net","feber.se","fiskejournalen.se","fordonsteknik.net","forestindustry.org","guldkanalen.se","idrottsbranschen.se","inkopsradet.se","nordicinformer.com","pepperdeals.se","recipify.com","samfalligheterna.se","svenskverkstad.se","tjock.se","transportnytt.se","upphandling24.se"],"resourceTypes":["ping"]},"id":179,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["kurera.se","onkologiisverige.se","rejsa.nu","skanesfolkblad.se"],"resourceTypes":["script"],"urlFilter":"/pa-"},"id":180,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["diginytt.se","kurera.se","onkologiisverige.se","rejsa.nu","skanesfolkblad.se"],"resourceTypes":["script"],"urlFilter":"/pa-"},"id":180,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["tvmatchen.nu"],"urlFilter":"/braze"},"id":181,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["djurbibeln.se","epochtimes.se","ettgottskratt.se","experimentarkivet.se","fotosidan.se","friatider.se","humorbibeln.se","kvinnatillkvinna.se","kyrkanstidning.se","lajvo.se","lektionsbanken.se","loppi.se","matbibeln.se","newsner.com","ng.se","nojeslivet.se","sillyseason.se","sportbibeln.se","tn.se"],"requestDomains":["connect.facebook.net"]},"id":182,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["allaaktier.se","allastudier.se","cirkulation.se","epochtimes.se","husbilskompisar.se","inblick.se","kottchark.se","magazin24.se","ordmedzcxy.se","powerbike.nu","rimlab.se","skippo.se","thaimassageguiden.se","varldenom.com"],"urlFilter":"/ads"},"id":183,"priority":10},
@@ -277,7 +277,7 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["corren.se","ekuriren.se","eposten.se","folkbladet.se","helagotland.se","kkuriren.se","kuriren.nu","mvt.se","norran.se","nsd.se","nt.se","pt.se","sn.se","strengnastidning.se","unt.se","vimmerbytidning.se","vt.se"],"urlFilter":"analytics"},"id":276,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["fastbikes.se"],"urlFilter":"/ad_agency"},"id":277,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/iab/iab.js"},"id":278,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["180.se"],"urlFilter":"/idle.min.js"},"id":279,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["nyan.ax"],"urlFilter":"/adserve"},"id":279,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/illustrationer/annons_"},"id":280,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"/images/site/annonser"},"id":281,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["dagenshultsfred.se","dagenskalmar.nu","dagensvastervik.se","dagensvimmerby.se","filmtopp.se","motorsportivarmland.nu","omkonst.com","saltvattensguiden.se","utstallningskritik.se"],"resourceTypes":["image"],"urlFilter":"/annons"},"id":282,"priority":10},
@@ -1470,5 +1470,7 @@
 {"action":{"type":"block"},"condition":{"resourceTypes":["script"],"urlFilter":"/nitro-min-adsm"},"id":1469,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["image","sub_frame"],"urlFilter":"/wp-content/banners"},"id":1470,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["script"],"urlFilter":"||automatos.se/p/"},"id":1471,"priority":10},
-{"action":{"type":"allow"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/umbraco/engage/management"},"id":1472,"priority":30}
+{"action":{"type":"allow"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/umbraco/engage/management"},"id":1472,"priority":30},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["nyan.ax"],"urlFilter":"/adwall.js"},"id":1473,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["nyan.ax"],"urlFilter":"/nyan-ad-banners"},"id":1474,"priority":10}
 ]
