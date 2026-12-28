@@ -46,7 +46,7 @@ const $hasRegexes$ = false;
 const todo = new Set();
 
 if ( $hasHostnames$ ) {
-    const scriptletHostnames = /* 39 */ ["m3.se","elle.se","hant.se","inet.se","leta.se","allas.se","feber.se","tjock.se","femina.se","mabra.com","norpan.se","rodeo.net","fempers.se","medibok.se","pilsner.nu","bio-link.se","byggahus.se","macworld.se","expressen.se","golflivet.se","pcforalla.se","svenskdam.se","synonymer.se","byggipedia.se","familjeliv.se","motherhood.se","vitaestilo.se","aftonbladet.se","galamagasin.se","landetsfria.se","inredningsvis.se","skrattsajten.com","tidningensyre.se","fiskejournalen.se","kandisvarlden.com","husbilskompisar.se","tidningenglobal.se","residencemagazine.se","internetodontologi.se"];
+    const scriptletHostnames = /* 37 */ ["m3.se","elle.se","hant.se","inet.se","leta.se","allas.se","femina.se","mabra.com","norpan.se","rodeo.net","fempers.se","medibok.se","pilsner.nu","bio-link.se","byggahus.se","macworld.se","expressen.se","golflivet.se","pcforalla.se","svenskdam.se","synonymer.se","byggipedia.se","familjeliv.se","motherhood.se","vitaestilo.se","aftonbladet.se","galamagasin.se","landetsfria.se","inredningsvis.se","skrattsajten.com","tidningensyre.se","fiskejournalen.se","kandisvarlden.com","husbilskompisar.se","tidningenglobal.se","residencemagazine.se","internetodontologi.se"];
     const collectArglistRefIndices = (out, hn, r) => {
         let l = 0, i = 0, d = 0;
         let candidate = '';
@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 39 */ ["20","1,2,5","2","12","19","2","10","10","1,2","2","18","1","24,25,26","21","21","28","1","20","1,5,6,7,8,9","1","20","1,2","22,23","3,4","1","2","1","1","1","24,25,26","1,13,14,15,16,17","18","24,25,26","27","21","11","24,25,26","2","18"];
+        const arglistRefs = /* 37 */ ["19","1,2,5","2","11","18","2","1,2","2","17","1","23,24,25","20","20","27","1","19","1,5,6,7,8,9","1","19","1,2","21,22","3,4","1","2","1","1","1","23,24,25","1,12,13,14,15,16","17","23,24,25","26","20","10","23,24,25","2","17"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,8 +123,8 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 29 */ ["","11,0,1","11,2,3","1,4,5","1,4,6","11,7,1","11,8,9","11,10,11","11,12,3","11,13,3","15,14,15","5,16,17","8,18,19","8,20,21","8,22,23","8,24,25","8,26,25","8,27,25","1,4,28","11,29,30","11,31,1","1,4,32","9,33","5,33,34","9,35","9,36","9,37","1,4,38","1,4,39"];
-    const args = /* 40 */ ["a[href*=\"/t?a=\"]","?url","a[href*=\".io/c/\"]","?u","script","contextmenu","e.keyCode","a[href*=\"/click\"]","a[href*=\"&amp;u\"]","?amp;u","a[href*=\"&ued=\"]","?ued","a[href*=\".pxf.io\"]","a[href*=\".sjv.io\"]","fs","1","cookie_consent","denied","allow-marketing-cookies","0","cmplz_banner-status","dismissed","cmplz_functional","allow","cmplz_marketing","deny","cmplz_preferences","cmplz_statistics","e.preventDefault","a[href*=\"&cpdir\"]","?cpdir","a[href*=\"/idg.digidip.net/\"]","decodeURIComponent","/^ev_did|ev_sid/","$remove$","article_count","read_articles","wordpress_sezz_id","gtm.start","request_ads_to_display"];
+    const arglists = /* 28 */ ["","11,0,1","11,2,3","1,4,5","1,4,6","11,7,1","11,8,9","11,10,11","11,12,3","11,13,3","5,14,15","8,16,17","8,18,19","8,20,21","8,22,23","8,24,23","8,25,23","1,4,26","11,27,28","11,29,1","1,4,30","9,31","5,31,32","9,33","9,34","9,35","1,4,36","1,4,37"];
+    const args = /* 38 */ ["a[href*=\"/t?a=\"]","?url","a[href*=\".io/c/\"]","?u","script","contextmenu","e.keyCode","a[href*=\"/click\"]","a[href*=\"&amp;u\"]","?amp;u","a[href*=\"&ued=\"]","?ued","a[href*=\".pxf.io\"]","a[href*=\".sjv.io\"]","cookie_consent","denied","allow-marketing-cookies","0","cmplz_banner-status","dismissed","cmplz_functional","allow","cmplz_marketing","deny","cmplz_preferences","cmplz_statistics","e.preventDefault","a[href*=\"&cpdir\"]","?cpdir","a[href*=\"/idg.digidip.net/\"]","decodeURIComponent","/^ev_did|ev_sid/","$remove$","article_count","read_articles","wordpress_sezz_id","gtm.start","request_ads_to_display"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
         if ( ref < 0 ) { continue; }
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
+})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
 
 void 0;

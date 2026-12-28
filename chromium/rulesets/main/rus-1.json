@@ -1092,5 +1092,8 @@
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["ref2"]}}},"type":"redirect"},"condition":{"initiatorDomains":["sports.ru"],"resourceTypes":["image","sub_frame","xmlhttprequest"],"urlFilter":"^ref2="},"id":1091},
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["socialAlias"]}}},"type":"redirect"},"condition":{"requestDomains":["www.kinopoisk.ru"],"resourceTypes":["main_frame"],"urlFilter":"^socialAlias="},"id":1092},
 {"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["ref2"]}}},"type":"redirect"},"condition":{"requestDomains":["sports.ru"],"resourceTypes":["main_frame"],"urlFilter":"^ref2="},"id":1093},
-{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["from"]}}},"type":"redirect"},"condition":{"resourceTypes":["main_frame"],"urlFilter":"||yandex.*=globalbar_*^from="},"id":1094}
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["from"]}}},"type":"redirect"},"condition":{"resourceTypes":["main_frame"],"urlFilter":"||yandex.*=globalbar_*^from="},"id":1094},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["email_source"]}}},"type":"redirect"},"condition":{"requestDomains":["github.com"],"resourceTypes":["main_frame"],"urlFilter":"^email_source="},"id":1095},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["email_token"]}}},"type":"redirect"},"condition":{"requestDomains":["github.com"],"resourceTypes":["main_frame"],"urlFilter":"^email_token="},"id":1096},
+{"action":{"redirect":{"transform":{"queryTransform":{"removeParams":["notification_id"]}}},"type":"redirect"},"condition":{"requestDomains":["github.com"],"resourceTypes":["main_frame"],"urlFilter":"^notification_id="},"id":1097}
 ]

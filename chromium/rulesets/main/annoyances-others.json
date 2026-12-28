@@ -437,5 +437,6 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"/plugins/right-click-disable-orignal/"},"id":436,"priority":10},
 {"action":{"type":"allow"},"condition":{"initiatorDomains":["kotobukiya-us.com"],"resourceTypes":["script"],"urlFilter":"||cdn.506.io/eg/script.js"},"id":437,"priority":30},
 {"action":{"type":"block"},"condition":{"urlFilter":"||dealabs.com/tendance?"},"id":438,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||browserling.com/js/sale2.js"},"id":439,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||browserling.com/js/sale2.js"},"id":439,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||av-comparatives.org/wp-content/uploads/pum/pum-site-scripts.js"},"id":440,"priority":10}
 ]

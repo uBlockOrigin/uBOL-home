@@ -19,14 +19,34 @@
  "condition": {
   "domainType": "firstParty",
   "initiatorDomains": [
-   "matomeantena.com"
+   "matomeantena.com",
+   "nullpoantenna.com"
   ],
-  "regexFilter": "\\.com\\/[0-9a-z]+\\/[A-Za-z]+\\?z=\\d+$",
+  "regexFilter": "\\.com\\/[0-9a-f]{10}\\/[0-9a-z]{4,6}\\/[0-9a-f]{14}\\.jpg",
+  "resourceTypes": [
+   "image"
+  ]
+ },
+ "id": 2,
+ "priority": 10
+},
+{
+ "action": {
+  "type": "block"
+ },
+ "condition": {
+  "domainType": "firstParty",
+  "initiatorDomains": [
+   "matomeantena.com",
+   "nullpoantenna.com"
+  ],
+  "isUrlFilterCaseSensitive": true,
+  "regexFilter": "\\.com\\/[0-9a-z]+\\/[A-Za-z]+\\?z=[0-9]+$",
   "resourceTypes": [
    "script"
   ]
  },
- "id": 2,
+ "id": 3,
  "priority": 10
 },
 {

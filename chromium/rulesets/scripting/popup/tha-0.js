@@ -23,7 +23,7 @@
 // Isolate from global scope
 (function uBOL_preventPopup() {
 
-    const details = {"id":"tha-0","block":{"hostnames":["35.193.89.147"],"regexes":[]},"allow":{"hostnames":[],"regexes":[]}};
+    const details = {"id":"tha-0","block":{"hostnames":["ffpce.com","noslox.pro","viieuvkf.com","35.193.89.147","nresystems.com"],"regexes":[]},"allow":{"hostnames":[],"regexes":[]}};
 
     self.preventPopupDetails = self.preventPopupDetails || [];
     self.preventPopupDetails.push(details);

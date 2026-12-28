@@ -47,7 +47,7 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.businessinsider.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.businessinsider.com/ajax/stream-ai-search"},"id":46,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["chaletnursery.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||server.myrepai.com/web/load"},"id":47,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.dell.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.dell.com/csbapi/unifiedai-chat/"},"id":48,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["www.dell.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.dell.com/csbapi/searchux/productai/getpanelcontent/"},"id":49,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.brickfanatics.com"],"resourceTypes":["script"],"urlFilter":"||www.brickfanatics.com/studzo/widget.js"},"id":49,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.dell.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.dell.com/shopapi/mm-offer-compare/summarize/"},"id":50,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["docs.docker.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||ai-backend-service.docker.com/"},"id":51,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["github.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||api.individual.githubcopilot.com/"},"id":52,"priority":10},

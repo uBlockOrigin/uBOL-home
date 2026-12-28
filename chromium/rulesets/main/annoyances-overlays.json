@@ -282,6 +282,7 @@
 {"action":{"responseHeaders":[{"header":"content-security-policy","operation":"append","value":"script-src * 'unsafe-inline'"}],"type":"modifyHeaders"},"condition":{"requestDomains":["quicasting.it","sysnettechsolutions.com"],"resourceTypes":["main_frame","sub_frame"]},"id":281},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||kunststoffe.de/ads_tracking.js"},"id":282,"priority":30},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["xmlhttprequest"],"urlFilter":"||luckydesigner.space/adview_"},"id":283,"priority":30},
+{"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["script"],"urlFilter":"||tools.realgm.com/*.js|"},"id":284,"priority":10},
 {"action":{"type":"block"},"condition":{"domainType":"firstParty","resourceTypes":["script"],"urlFilter":"||thedarkblues.co.uk/applications/adsense/interface/js/adbd.js^"},"id":285,"priority":10},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","requestDomains":["bigten.org","cheatnetwork.eu","hbstack.dev","sheffieldforum.co.uk"],"resourceTypes":["xmlhttprequest"]},"id":286,"priority":30},
 {"action":{"type":"allow"},"condition":{"domainType":"firstParty","resourceTypes":["script"],"urlFilter":"||ads.twitcasting.tv/js/env_test/ads.js"},"id":287,"priority":30},

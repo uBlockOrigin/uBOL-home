@@ -439,7 +439,7 @@
 {"action":{"type":"block"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||thaiguiden.no/tg-980.html"},"id":438,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||youtube.com/embed/*&origin=https%3a%2f%2fwww.feltet.dk&widgetid=1"},"id":439,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||artodata.net/site/ads/"},"id":440,"priority":10},
-{"action":{"redirect":{"extensionPath":"/web_accessible_resources/google-ima.js"},"type":"redirect"},"condition":{"initiatorDomains":["berlingske.dk","bt.dk","feltet.dk"],"resourceTypes":["script"],"urlFilter":"||imasdk.googleapis.com/js/sdkloader/ima3.js"},"id":441,"priority":11},
+{"action":{"redirect":{"extensionPath":"/web_accessible_resources/google-ima.js"},"type":"redirect"},"condition":{"initiatorDomains":["berlingske.dk","bt.dk","feltet.dk","presse-fotos.dk"],"resourceTypes":["script"],"urlFilter":"||imasdk.googleapis.com/js/sdkloader/ima3.js"},"id":441,"priority":11},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["bt.no"],"requestDomains":["finn.no"],"resourceTypes":["sub_frame"]},"id":442,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["sub_frame"],"urlFilter":"||tipster.no/embed"},"id":443,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www-nrk-no.translate.goog"],"requestDomains":["innlogging.nrk.no"],"resourceTypes":["sub_frame"]},"id":444,"priority":10},

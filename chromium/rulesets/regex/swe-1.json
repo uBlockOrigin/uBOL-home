@@ -102,5 +102,24 @@
  },
  "id": 6,
  "priority": 10
+},
+{
+ "action": {
+  "type": "block"
+ },
+ "condition": {
+  "domainType": "firstParty",
+  "initiatorDomains": [
+   "feber.se",
+   "tjock.se"
+  ],
+  "regexFilter": "^https?:\\/\\/(www\\.)?(feber|tjock)\\.se\\/(api\\/)?[a-z]{4,12}\\/[a-z]{4,12}(\\/[a-z]{4,12})?\\/$",
+  "resourceTypes": [
+   "ping",
+   "xmlhttprequest"
+  ]
+ },
+ "id": 7,
+ "priority": 10
 }
 ]

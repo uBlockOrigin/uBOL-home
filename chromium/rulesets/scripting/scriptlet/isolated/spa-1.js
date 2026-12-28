@@ -91,7 +91,7 @@ if ( $hasHostnames$ ) {
     }
     // Collect arglist references
     if ( todoIndices.size ) {
-        const arglistRefs = /* 68 */ ["15","23","23","23","23","23","32","23","2","33","17","34","19","4","34","34","34","13","34","24","34","16","18,34","31","5,6,7,8","23","34","34","10","34","14","13","34","27","5,6,7,8","25","28","20","23","3","13","34","34","10","9","34","13","34","26","26","30","11","13","22","13","30","13","11","13","13","12","21","13","1","13","29","13","21"];
+        const arglistRefs = /* 68 */ ["16","24","24","24","24","24","33","24","2,3","34","18","35","20","5","35","35","35","14","35","25","35","17","19,35","32","6,7,8,9","24","35","35","11","35","15","14","35","28","6,7,8,9","26","29","21","24","4","14","35","35","11","10","35","14","35","27","27","31","12","14","23","14","31","14","12","14","14","13","22","14","1","14","30","14","22"];
         for ( const i of todoIndices ) {
             for ( const ref of JSON.parse(`[${arglistRefs[i]}]`) ) {
                 todo.add(ref);
@@ -123,8 +123,8 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 35 */ ["","1,0,1","1,0,2","5,3,4","8,5,6","8,7,8","8,9,6","15,10,6","5,10,6","1,0,11","8,12,13","8,14,6","11,15,16,17","5,18,19","8,20,13","8,21,13","20,22,6","8,23,6","11,24,16,25","13,26,27","13,28,29","8,14,19","8,30,6","6","11,31,32","11,33,34,25","15,35,6","7,36,37,38","7,39,40,41","5,42,4","15,43,44","7,45,46,13","1,0,47","1,0,48","8,49,6"];
-    const args = /* 50 */ ["script","lockScreen","/_adBlockDetectorExecuted|checkForbiddenBrowsers/","/^adblock/","$remove$","unlock","1","modalVisited","true","adsCompleted","finalReloadDone","modifiedParagraphs.add","force_ad","2","visited","a[href^=\"https://adesampa.com.br/\"]","[href]","removeParam","last_ads","yes","Ads","clicked_ads","adtura","modal_promo",".download-links a[href^=\"https://unlock.uberxviral.com/#\"]","base64decode","_theme-banner-upper","html","bgPartners2019",".videoContainer > div.beachPartners + div","CLI_02_Dxxxxxxxxxxxxxxx","a[href*=\"://ouo.io/\"]","?s","a[href^=\"https://seriesmp4.club/dl/?go=aHR0c\"]","?go","yan_hero_ad_shown","a.reward_ads[data-url]","href","[data-url]","iframe[data-src]","src","[data-src]","adwallLocked","nf_done_clicks_v3_new","3","a[data-stream][target=\"_blank\"]","data-clicks","ads-popup","url_popup","player"];
+    const arglists = /* 36 */ ["","1,0,1","1,0,2","1,0,3","5,4,5","8,6,7","8,8,9","8,10,7","15,11,7","5,11,7","1,0,12","8,13,14","8,15,7","11,16,17,18","5,19,20","8,21,14","8,22,14","20,23,7","8,24,7","11,25,17,26","13,27,28","13,29,30","8,15,20","8,31,7","6","11,32,33","11,34,35,26","15,36,7","7,37,38,39","7,40,41,42","5,43,5","15,44,45","7,46,47,14","1,0,48","1,0,49","8,50,7"];
+    const args = /* 51 */ ["script","lockScreen","offsetHeight===0","/_adBlockDetectorExecuted|checkForbiddenBrowsers/","/^adblock/","$remove$","unlock","1","modalVisited","true","adsCompleted","finalReloadDone","modifiedParagraphs.add","force_ad","2","visited","a[href^=\"https://adesampa.com.br/\"]","[href]","removeParam","last_ads","yes","Ads","clicked_ads","adtura","modal_promo",".download-links a[href^=\"https://unlock.uberxviral.com/#\"]","base64decode","_theme-banner-upper","html","bgPartners2019",".videoContainer > div.beachPartners + div","CLI_02_Dxxxxxxxxxxxxxxx","a[href*=\"://ouo.io/\"]","?s","a[href^=\"https://seriesmp4.club/dl/?go=aHR0c\"]","?go","yan_hero_ad_shown","a.reward_ads[data-url]","href","[data-url]","iframe[data-src]","src","[data-src]","adwallLocked","nf_done_clicks_v3_new","3","a[data-stream][target=\"_blank\"]","data-clicks","ads-popup","url_popup","player"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
         if ( ref < 0 ) { continue; }
@@ -139,6 +139,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e0f2eae4-d8e3-4584-98d4-c8cbed04882a");
+})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
 
 void 0;

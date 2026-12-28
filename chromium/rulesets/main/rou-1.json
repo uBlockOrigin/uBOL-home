@@ -449,5 +449,6 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||dej24.ro/wp-content/uploads/*/banner"},"id":448,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||sp-ao.shortpixel.ai/*.infodej.ro*webp"},"id":449,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||dej24.ro/*.gif"},"id":450,"priority":10},
-{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||dejeanul.ro/*.gif"},"id":451,"priority":10}
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||dejeanul.ro/*.gif"},"id":451,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["image"],"urlFilter":"||sighet-online.ro/*.gif"},"id":452,"priority":10}
 ]
