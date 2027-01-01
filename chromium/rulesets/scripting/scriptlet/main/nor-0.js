@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 28 */ ["","11,0,1","17,2","18,3","12,4,5","7,6,7","24,8","15,9","17,10","24,11","22,12","11,13,1","12,14","22,15,16","11,17,18","11,19,18","12,20","11,21,18","18,22,23","12,24,25","34","11,26,18","11,27,1","15,28","15,29","12,24,30","14,31","15,32"];
+    const arglists = /* 28 */ ["","12,0,1","18,2","19,3","13,4,5","7,6,7","26,8","16,9","18,10","26,11","23,12","12,13,1","13,14","23,15,16","12,17,18","12,19,18","13,20","12,21,18","19,22,23","13,24,25","35","12,26,18","12,27,1","16,28","16,29","13,24,30","15,31","16,32"];
     const args = /* 33 */ ["showAd","false","document.dispatchEvent","data-track","dfpConfig","loadAds","enabled","testhide","onload","damoh","adclick","__AB__","contextmenu","adblock","adblockDetector","load","concat","adblockEnabled","noopFunc","trackAdblock","AdsReloadConfig","adblockerAlert","class",".dfp-loaded","EventTarget.prototype.addEventListener","window.TextDecoder","pbjs.onEvent","__INITIAL_STATE__.features.should-show-snow","gpt.js","v.fwmrm.net/ad/g/1","adsbygoogle.js","/doCheck\\(.,.\\)/","pagead2.googlesyndication.com"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

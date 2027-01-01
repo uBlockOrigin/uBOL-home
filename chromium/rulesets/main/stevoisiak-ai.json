@@ -107,5 +107,7 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.br.de"],"resourceTypes":["sub_frame"],"urlFilter":"||embeds-br24.br.de/v2/embed/module/1543433"},"id":106,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["hollywoodreporter.com","theverge.com","variety.com"],"resourceTypes":["script"],"urlFilter":"||trinitymedia.ai/player/"},"id":107,"priority":40},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.snipp.com"],"resourceTypes":["script"],"urlFilter":"||widget.younet.ai/index.js"},"id":108,"priority":10},
-{"action":{"type":"block"},"condition":{"initiatorDomains":["www.backmarket.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.backmarket.com/api/shopping-agent/v1/chats"},"id":109,"priority":10}
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.backmarket.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||www.backmarket.com/api/shopping-agent/v1/chats"},"id":109,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["www.costco.com"],"resourceTypes":["script"],"urlFilter":"||apps.bazaarvoice.com/apps/review_summaries/"},"id":110,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["studio.youtube.com"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||studio.youtube.com/youtubei/v1/yta_web/get_cards"},"id":111,"priority":10}
 ]

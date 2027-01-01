@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 19 */ ["","14,0","10","12,1,2","14,3","14,4","11,5,6","14,7","37,8","10,9,10","14,11","28,12","12,13,14","22,15,16","22,17,18","10,19,20","14,21","15,22","14,23"];
+    const arglists = /* 19 */ ["","15,0","11","13,1,2","15,3","15,4","12,5,6","15,7","38,8","11,9,10","15,11","30,12","13,13,14","23,15,16","23,17,18","11,19,20","15,21","16,22","15,23"];
     const args = /* 24 */ ["ai_","onload","noBackPlease","adsbygoogle","show","adblockcheck","false","ai_adb","ads","_blank","10","location","tool","document.write","unescape","load","ADS","click","_0x","","1","appendChild","php","loadScript"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

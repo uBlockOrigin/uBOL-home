@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 78 */ ["","16,0,1,2,3,4","40,5,6,7","40,8,6,7","11,9,10","11,11,10","11,12,13","11,14,15","2,16,17,6,18","3,16,17,6,19","47,20,17,21","14,22","11,23,24","14,25","15,26","17,27","22,28,22","14,29","11,30,17","22,31,32","11,33,10","17,34","22,35,36","18,37,38","11,39,40","27,41,42,43","14,44,45","18,46,47","22,28,48","11,49,24","11,50,15","1,51,42,43","12,52,53","11,54,15","22,17,55","24,56","11,57,58","11,59,58","12,60,61","22,62,63","22,64","17,65","18,66,67","11,68,24","12,69","12,70,71","11,72,24","27,73,17,74","11,75,24","11,76,77","11,78,77","17,79","11,80,24","11,81,13","11,82,24","11,83,24","11,84,24","11,85,24","12,86,87","11,88,10","27,89","24,90","23,91,92","11,93,24","11,94,77","22,95,96","24,97","2,98,17,6,99","18,100,101","12,102,17","22,28,103","11,104,10","11,105,1","12,106,107","12,108,109","17,110","18,46,111","12,102,112"];
+    const arglists = /* 78 */ ["","17,0,1,2,3,4","40,5,6,7","40,8,6,7","12,9,10","12,11,10","12,12,13","12,14,15","2,16,17,6,18","3,16,17,6,19","48,20,17,21","15,22","12,23,24","15,25","16,26","18,27","23,28,22","15,29","12,30,17","23,31,32","12,33,10","18,34","23,35,36","19,37,38","12,39,40","29,41,42,43","15,44,45","19,46,47","23,28,48","12,49,24","12,50,15","1,51,42,43","13,52,53","12,54,15","23,17,55","26,56","12,57,58","12,59,58","13,60,61","23,62,63","23,64","18,65","19,66,67","12,68,24","13,69","13,70,71","12,72,24","29,73,17,74","12,75,24","12,76,77","12,78,77","18,79","12,80,24","12,81,13","12,82,24","12,83,24","12,84,24","12,85,24","13,86,87","12,88,10","29,89","26,90","24,91,92","12,93,24","12,94,77","23,95,96","26,97","2,98,17,6,99","19,100,101","13,102,17","23,28,103","12,104,10","12,105,1","13,106,107","13,108,109","18,110","19,46,111","13,102,112"];
     const args = /* 113 */ ["matchMedia.call","1","json:\"none\"","condition","max-width","..show_ads=false","propsToMatch","/statsig/initialize?","v2:$.param_stores.*./^interstitial_/.value.shouldShow=false","Object.prototype.hasAd","false","Object.prototype.isAdActive","Object.prototype.vastOptions","{}","Object.prototype.showNativeAdFormat","0","advertising","","/player/metadata",".json","[breakId]","_VMAP_","bait","Object.prototype.showInterstitialModalIfRequired","noopFunc","/AdBlock/i","adsbygoogle","freeProConfig.btnRefresh","DOMContentLoaded","adBoxEl","mobiles","scroll","adBlockerCalled","DMP_IS_AUTOPLAY_ENABLED","createApp","load","document.cookie","id","#div-gpt-ad-header","inviewstitial_fired","true","(f-1)","*","0.001","firstLoad","300","style",".tadm_ad_unit","interstitial-popup","add_h2023","abp1","continueToVideoUrl","JSON.parse","/interstitial?viewkey=","player.postitialTimeout","returnAd","hidden","adformtag","[]","customAdlistMob","$","exoMobilePop","/^(?:scroll|touchmove|wheel)$/","preventDefault","/^(?:mousewheel|touchmove)$/","mobileAdvPop","data-universal-link","body","InfCustomSTAMobileFunc","bindPostitial","document.getElementsByClassName","adBlocked","initializeInterstitial","isPeriodic","0.02","PopUnder.bindEvent","exoUrl","undefined","organicPop","popUnderUrl","Object.prototype.vjsPlayer.ads","nor","nor.pageview","nor.eventURL","nor.pageviewURL","nor.setPageData","document.querySelectorAll","superPOP","use_second_popunder","countdown","crLoad","eval","/ddnext|ddtop/","bw_no_ad","ads_every_x_videos","click","clkUnder","cache_loader","RecommendItems.RecommendInfo.[-].DataSource.[=].spsr RecommendInfo.[-].DataSource.[=].spsr","m/product/ajax/productPersonalization","height","iframe[src=\"https://dq.h1g.jp/img/ad/ad_heigu.html\"]","document.createElement","interstitialAdDiv","showme","pcc","jmp","Math","document.write","_rand","adsbyimobile","div[class*=\"site-header__with-mobile-leaderboard\"]","window.ts"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

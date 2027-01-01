@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 11 */ ["","12,0,1","14,2","14,3","11,4,5","17,6","10,7,8,9","17,10","10","17,11","11,12,13"];
+    const arglists = /* 11 */ ["","13,0,1","15,2","15,3","12,4,5","18,6","11,7,8,9","18,10","11","18,11","12,12,13"];
     const args = /* 14 */ ["onload","shuffleArray","location","Banner","_dlf.adfree","1","BetterJsPop","","10","obj","canRunAds","_renderAdblock","isASFailed","true"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

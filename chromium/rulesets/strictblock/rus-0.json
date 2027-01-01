@@ -4325,7 +4325,7 @@
   "type": "redirect"
  },
  "condition": {
-  "regexFilter": "^[^:]+:\\/\\/([^:/]+\\.)?e\\.radikal\\.host\\/.*?\\..*",
+  "regexFilter": "^[^:]+:\\/\\/([^:/]+\\.)?hdmnm\\.link[^%.0-9a-z_-].*?2ip\\..*",
   "resourceTypes": [
    "main_frame"
   ]
@@ -4341,28 +4341,12 @@
   "type": "redirect"
  },
  "condition": {
-  "regexFilter": "^[^:]+:\\/\\/([^:/]+\\.)?hdmnm\\.link[^%.0-9a-z_-].*?2ip\\..*",
-  "resourceTypes": [
-   "main_frame"
-  ]
- },
- "id": 7,
- "priority": 29
-},
-{
- "action": {
-  "redirect": {
-   "regexSubstitution": "/strictblock.html#\\0"
-  },
-  "type": "redirect"
- },
- "condition": {
   "regexFilter": "^[^:]+:\\/\\/([^:/]+\\.)?rsv\\.today\\/promo\\/2ipchange.*",
   "resourceTypes": [
    "main_frame"
   ]
  },
- "id": 8,
+ "id": 7,
  "priority": 29
 }
 ]

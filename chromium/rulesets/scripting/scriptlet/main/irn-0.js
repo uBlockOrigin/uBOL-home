@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 98 */ ["","10","11,0,1","11,2,3","11,4,5","11,6,5","17,7","12,8,9","22,10,11","27,12,13,14","11,15,16","12,17","11,18,19","22,20,21","18,22,23","11,24,16","22,25,11","22,21,26","12,27,28","11,29,30","11,31,19","22,32,33","22,21","7,34","12,35,36","24,37","7,38","11,39,40","11,41,40","11,42,1","11,43,1","11,44,1","12,45","22,1,46","12,27,47","18,48,23","12,49,50","12,49,21","27","13,51","12,9","12,52","12,49,53","12,54","15,55","1,56,13,57","11,58,30","22,21,26,59,60","11,61,30","11,62,19","11,63,40","11,64,40","22,65,66","11,67,40","12,68","22,69,70","17,17","7,71","13,72","11,73,40","11,74,75","22,76,11","27,77","17,78","11,8,30","7,79","7,80","22,32,81","17,82","14,83","17,84","7,85,86","17,87","11,88,5","11,89,19","11,90,91","11,92,30","11,93,30","11,94,30","11,95,30","11,96,30","18,97,1,98","23,99,100","12,101,102","7,103","11,104,91","11,105,30","27,1,1,40","17,106","1,107","18,108,23,109","22,110,111","11,112,3","11,113,30","11,114,30","11,115,3","11,116,3","11,117,30"];
+    const arglists = /* 98 */ ["","11","12,0,1","12,2,3","12,4,5","12,6,5","18,7","13,8,9","23,10,11","29,12,13,14","12,15,16","13,17","12,18,19","23,20,21","19,22,23","12,24,16","23,25,11","23,21,26","13,27,28","12,29,30","12,31,19","23,32,33","23,21","7,34","13,35,36","26,37","7,38","12,39,40","12,41,40","12,42,1","12,43,1","12,44,1","13,45","23,1,46","13,27,47","19,48,23","13,49,50","13,49,21","29","14,51","13,9","13,52","13,49,53","13,54","16,55","1,56,13,57","12,58,30","23,21,26,59,60","12,61,30","12,62,19","12,63,40","12,64,40","23,65,66","12,67,40","13,68","23,69,70","18,17","7,71","14,72","12,73,40","12,74,75","23,76,11","29,77","18,78","12,8,30","7,79","7,80","23,32,81","18,82","15,83","18,84","7,85,86","18,87","12,88,5","12,89,19","12,90,91","12,92,30","12,93,30","12,94,30","12,95,30","12,96,30","19,97,1,98","24,99,100","13,101,102","7,103","12,104,91","12,105,30","29,1,1,40","18,106","1,107","19,108,23,109","23,110,111","12,112,3","12,113,30","12,114,30","12,115,3","12,116,3","12,117,30"];
     const args = /* 118 */ ["constant.copyText","","jscd","{}","document.URL","undefined","document.referrer","nocontext","disableSelection","reEnable","scroll","return\"undefined\"","timeLeft","*","0.02","chromeOS","true","vc_url","ShowPopUp","false","load","contextmenu","onmousedown|onselectstart","body","adsShow","/contextmenu|copy|cut/","preventDefault","document.onclick","checkCookie","openTelegram","noopFunc","blurred","DOMContentLoaded","ajax_tptn_tracker","props.children.[].props.children.[].props.children.props.advertisment","document.onselectstart","killCopy","document.oncopy","trace data.vast_url data.ads","time1","0","time30","navigator.userAgent","navigator.appVersion","navigator.appName","eif","t.preventDefault","Hamisheonlinepaps","onselectstart|oncopy|oncontextmenu","jQuery","Drupal","candidatelogapi method:POST","document.oncontextmenu","wccp_pro","clear_body_at_all_for_extentions","SearchiaClick","document.getElementById","0.01","KetabrahPopup","elements","div#rmpPlayer","customnotify","runScript","window.screen.width","window.screen.height","click","720","needpop","pa_vc_url","copy","throw","result.commercialUrl result.watermark","PlayReports","count","appConfig.skips_limit","60000","/contextmenu|keydown|dragstart|mousemove/","countdown","show_wpcp_message","result.adsText result.adsLink","data.geocampaigns","videojs.ads","fixedPostGroups","updateAdContents","tinPa","data","data.vast data.content data.ad_id","SGPB_POPUP_PARAMS","socketUrl","VASTEnabled","vastURL","[]","disable_copy","disable_drag_text","disable_hot_keys","disable_drag_images","dealWithPrintScrKey","draggable","stay","document.createElement","join_telegram","document.write","renderAds","body.productStatus","_paq","_paq.push","window.LOCO_DATA.copyrightTranslation","tick","oncopy|oncut|onpaste","complete","/pageshow|focus|blur|visibilitychange|resume|freeze/","logStateChange","Metrix","Metrix.deauthorizeUser","Metrix.init","zebline","zebline.event","zebline.event.track"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

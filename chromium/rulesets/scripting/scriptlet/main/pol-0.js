@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 55 */ ["","10","24,0","24,1","18,2,3,4","14,5,6","12,7,8","12,9,10","17,11","24,12","17,13","11,14,15","23,16,17","11,18,19","11,20,19","11,21,19","11,22,15","11,23,15","14,24,25","22,26,27","14,28","23,29,30","17,31","14,32,33","17,34","32","28,35,36,37,38,39","14,40,41","12,42,43","24,44","24,45","37,46","17,47","14,48","17,49","14,50","24,51","11,52,53","14,54","17,55","18,56,57,4","1,58,59,60","11,61,15","1","1,62,41,60","12,63","12,64,65","18,2,66","12,42,67","27","27,68","12,69,70","1,71","12,72","10,73"];
+    const arglists = /* 55 */ ["","11","26,0","26,1","19,2,3,4","15,5,6","13,7,8","13,9,10","18,11","26,12","18,13","12,14,15","24,16,17","12,18,19","12,20,19","12,21,19","12,22,15","12,23,15","15,24,25","23,26,27","15,28","24,29,30","18,31","15,32,33","18,34","33","30,35,36,37,38,39","15,40,41","13,42,43","26,44","26,45","38,46","18,47","15,48","18,49","15,50","26,51","12,52,53","15,54","18,55","19,56,57,4","1,58,59,60","12,61,15","1","1,62,41,60","13,63","13,64,65","19,2,66","13,42,67","29","29,68","13,69,70","1,71","13,72","11,73"];
     const args = /* 74 */ ["ads","ub_ct_load","style","#phContent_avastBadge","stay","PrebidDamOpen","800","decodeURIComponent","newAdblockBoardDisplayed","addEventListener","/faBar[\\s\\S]*?insertAdjacentElement/","WP.inline","iaqExt","__headpayload","WP.gaf.loadBunch","noopFunc","WP","r https","Object.prototype.rekids","undefined","Object.prototype.gafSlot","Object.prototype.advViewability","Object.prototype.loadBunch","Object.prototype.loadAndRunBunch","HubAPI","3000","message","t.origin===k","/getComputedStyle[\\s\\S]*?style\\.display=\"none\"[\\s\\S]*?styleBlocked[\\s\\S]*?detected/","WP.prebid","onLoad","Object.prototype.bodyCode","visibility","0","wp_consent_color","function neTick(){neTickCounter++;if(neTickCounter<=neTickCountLimit){neTickAjax=$.ajax({type:\"POST\"","url:adminAjaxUrl+\"?action=ne_tick\"","dataType:\"json\"","success:function(data){neTickResponseAction(data)}})}}","10000","function check(){console.log(\"checked\");if($(\".adform\").children().length>3){console.log(\"its more\");$(\".adform\").children(\".adform-banner\").show();clearTimeout(check)}}","1000","$","/loadData|halfpage|welcome|screening|placement|adtitle/","detectAB","_yhbog","RTCPeerConnection","launchOpenWindow","ubfix()","o6c6e","no-ads-info","yafaIt","displayed","false","bioEp.showPopup","uabpd3","scrolling","iframe#sg-iframe[scrolling=\"no\"]","#iwa_source=timeout","15000","0.02","loadElement","function","billboard750","jQuery","#sdWelcomeScreen","[href^=\"https://www.purepc.pl/red1r.php\"]","#AdPopup","redirectId","document.querySelectorAll","popMagic","TheLink","Math.random","_blank"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

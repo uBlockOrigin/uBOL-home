@@ -184,5 +184,6 @@
 {"action":{"type":"block"},"condition":{"initiatorDomains":["tilannemedia.fi"],"resourceTypes":["script"],"urlFilter":"||cdn.nuload.net/tilannemedia_fi/ad.js"},"id":183,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["huuto.net"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||huuto.net/data/house-ads"},"id":184,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["hintaseuranta.fi"],"requestDomains":["claspo.io"]},"id":185,"priority":10},
-{"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||hintaseuranta.fi/data/deals/banner"},"id":186,"priority":10}
+{"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||hintaseuranta.fi/data/deals/banner"},"id":186,"priority":10},
+{"action":{"redirect":{"extensionPath":"/web_accessible_resources/noop.js"},"type":"redirect"},"condition":{"initiatorDomains":["telsu.fi"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||telsu.fi/mainos/t.gif"},"id":187,"priority":11}
 ]

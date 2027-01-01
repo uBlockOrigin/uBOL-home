@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 39 */ ["","11,0,1","11,2,3","11,4,5","14,6","11,7,1","18,8,9,10","24,11","18,12","18,13,14","12,15,16","22,17,18","14,19,20","22,17","22,21","11,22,1","12,23,24","22,25,26","12,27,28","11,29,30","14,31,32","12,33,34","11,35,36","11,37,36","11,38,1","12,27,39","11,40,5","24,4","12,41,42","12,43,42","11,44,45","24,46","11,47,3","11,48,49","11,50,1","11,51,1","11,52,53","18,54,55","18,8,9"];
+    const arglists = /* 39 */ ["","12,0,1","12,2,3","12,4,5","15,6","12,7,1","19,8,9,10","26,11","19,12","19,13,14","13,15,16","23,17,18","15,19,20","23,17","23,21","12,22,1","13,23,24","23,25,26","13,27,28","12,29,30","15,31,32","13,33,34","12,35,36","12,37,36","12,38,1","13,27,39","12,40,5","26,4","13,41,42","13,43,42","12,44,45","26,46","12,47,3","12,48,49","12,50,1","12,51,1","12,52,53","19,54,55","19,8,9"];
     const args = /* 56 */ ["exitpopup_overlay","noopFunc","showVignette","falseFunc","getComputedStyle","undefined","E(!1)","show_modal","style","body","stay","oxyShowModal","oncontextmenu","href","[href*=\"ad.adverticum.net\"]","document.createElement","setTimeout","mouseleave","showFbPopup","FbExit","3000","mouseout","cookie_alert_overlay","Math.random","_0x","load","reklám blokkolókat","window._ceCTSData","hirdetések","adblock","false","adstest","4000","document.head","currentScript.remove","AdHandler.adblocked","0","AdHandler.adBlockEnabled","AdHandler.checkAdblock","a2blckLayer","tie.ad_blocker_detector","document.addEventListener","ai_run_","document.getElementById","ENABLE_PAGE_LEVEL_ADS","true","document.body.style","detect_adblock","gemiusStream","{}","gemiusStream.event","gemiusStream.init","window.ado","null","class","section[class=\"life-section l-section-main article-section l-section-article\"]"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

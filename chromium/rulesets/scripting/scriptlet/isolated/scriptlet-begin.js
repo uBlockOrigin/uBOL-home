@@ -1577,7 +1577,9 @@ scriptletGlobals.origins = (( ) => {
     if ( docloc.ancestorOrigins?.length ) {
         const topOrigin = docloc.ancestorOrigins[docloc.ancestorOrigins.length-1];
         if ( topOrigin !== 'null' ) {
-            origins.push({ origin: topOrigin });
+            let path;
+            try { path = self.top.location.pathname; } catch { }
+            origins.push({ origin: topOrigin, path });
         } else if ( scriptletGlobals.topOrigin ) {
             origins.push({ origin: scriptletGlobals.topOrigin });
         }
@@ -1616,11 +1618,11 @@ scriptletGlobals.origins = (( ) => {
     return out;
 })();
 
-scriptletGlobals.functionRefs = /* 22 */ [replaceNodeText,removeNodeText,trustedCreateHTML,trustedSetAttr,trustedSetLocalStorageItem,setLocalStorageItem,preventRefresh,setAttr,setCookie,removeCookie,trustedSetCookie,hrefSanitizer,trustedClickElement,removeClass,trustedSetSessionStorageItem,setSessionStorageItem,closeWindow,trustedSetCookieReload,preventNavigation,multiup,setCookieReload,preventDialog];
+scriptletGlobals.functionRefs = /* 22 */ [replaceNodeText,removeNodeText,trustedCreateHTML,trustedSetAttr,trustedSetLocalStorageItem,setLocalStorageItem,setAttr,preventRefresh,setCookie,removeCookie,trustedSetCookie,hrefSanitizer,trustedClickElement,removeClass,trustedSetSessionStorageItem,setSessionStorageItem,closeWindow,trustedSetCookieReload,preventNavigation,multiup,setCookieReload,preventDialog];
 
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

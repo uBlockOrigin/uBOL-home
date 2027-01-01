@@ -601,7 +601,7 @@
 {"action":{"type":"block"},"condition":{"excludedInitiatorDomains":["digitalmoney.pl"],"requestDomains":["www.comperialead.pl"]},"id":600,"priority":10},
 {"action":{"type":"block"},"condition":{"excludedInitiatorDomains":["www.donald.pl"],"requestDomains":["spolecznosci.net"],"resourceTypes":["image","script","sub_frame"]},"id":601,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||static-olxeu.akamaized.net/static/olxpl/naspersclassifieds-regional/olxeu-atlas-web/static/js/advertising.js"},"id":602,"priority":40},
-{"action":{"type":"block"},"condition":{"requestDomains":["a.ib.gazeta.pl","ad.bitbay.net","reklama-lowicz.pl","reklamawadowice24.pl","spolecznosci.mgr.consensu.org","track.omgpl.com"],"resourceTypes":["image"]},"id":603,"priority":10},
+{"action":{"type":"block"},"condition":{"requestDomains":["a.ib.gazeta.pl","ad.bitbay.net","cdn.slots.baxter.olx.org","reklama-lowicz.pl","reklamawadowice24.pl","spolecznosci.mgr.consensu.org","track.omgpl.com"],"resourceTypes":["image"]},"id":603,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||zalukaj.com/sdm.php"},"id":604,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"||converti.se/comparison/"},"id":605,"priority":10},
 {"action":{"type":"block"},"condition":{"initiatorDomains":["www.plotek.pl"],"resourceTypes":["xmlhttprequest"],"urlFilter":"||dfp.gazeta.pl/c.servlet?cn=dfpreferrer&cv=direct"},"id":606,"priority":10},

@@ -940,5 +940,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||lacocinita.pro/wp-json/lc/v*/promo^"},"id":939,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||estadao.com.br/pf/resources/js/prebid*.js"},"id":940,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||nintenderos.com/wp-content/themes/nintenderos-v3/assets/banners/"},"id":941,"priority":10},
-{"action":{"type":"block"},"condition":{"urlFilter":"||dai.grupogodo.com/md/adloader.js"},"id":942,"priority":10}
+{"action":{"type":"block"},"condition":{"urlFilter":"||dai.grupogodo.com/md/adloader.js"},"id":942,"priority":10},
+{"action":{"type":"block"},"condition":{"initiatorDomains":["libertaddigital.com"],"urlFilter":"||staticld.com/rt/ldads.min.js"},"id":943,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||sexosintabues30.com/wp-content/plugins/adblock-content-notice/"},"id":944,"priority":10}
 ]

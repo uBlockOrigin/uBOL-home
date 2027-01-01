@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 36 */ ["","1,0,1","1,0,2","1,0,3","5,4,5","8,6,7","8,8,9","8,10,7","15,11,7","5,11,7","1,0,12","8,13,14","8,15,7","11,16,17,18","5,19,20","8,21,14","8,22,14","20,23,7","8,24,7","11,25,17,26","13,27,28","13,29,30","8,15,20","8,31,7","6","11,32,33","11,34,35,26","15,36,7","7,37,38,39","7,40,41,42","5,43,5","15,44,45","7,46,47,14","1,0,48","1,0,49","8,50,7"];
+    const arglists = /* 36 */ ["","1,0,1","1,0,2","1,0,3","5,4,5","8,6,7","8,8,9","8,10,7","15,11,7","5,11,7","1,0,12","8,13,14","8,15,7","11,16,17,18","5,19,20","8,21,14","8,22,14","20,23,7","8,24,7","11,25,17,26","13,27,28","13,29,30","8,15,20","8,31,7","7","11,32,33","11,34,35,26","15,36,7","6,37,38,39","6,40,41,42","5,43,5","15,44,45","6,46,47,14","1,0,48","1,0,49","8,50,7"];
     const args = /* 51 */ ["script","lockScreen","offsetHeight===0","/_adBlockDetectorExecuted|checkForbiddenBrowsers/","/^adblock/","$remove$","unlock","1","modalVisited","true","adsCompleted","finalReloadDone","modifiedParagraphs.add","force_ad","2","visited","a[href^=\"https://adesampa.com.br/\"]","[href]","removeParam","last_ads","yes","Ads","clicked_ads","adtura","modal_promo",".download-links a[href^=\"https://unlock.uberxviral.com/#\"]","base64decode","_theme-banner-upper","html","bgPartners2019",".videoContainer > div.beachPartners + div","CLI_02_Dxxxxxxxxxxxxxxx","a[href*=\"://ouo.io/\"]","?s","a[href^=\"https://seriesmp4.club/dl/?go=aHR0c\"]","?go","yan_hero_ad_shown","a.reward_ads[data-url]","href","[data-url]","iframe[data-src]","src","[data-src]","adwallLocked","nf_done_clicks_v3_new","3","a[data-stream][target=\"_blank\"]","data-clicks","ads-popup","url_popup","player"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

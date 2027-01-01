@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 27 */ ["","17,0","15,1","17,2","12,3,4","7,5","12,6,7","17,8","17,9","17,10","12,9","17,11","12,12,13","11,14,15","11,16,17","17,18","10,19","18,20,21","12,22,23","12,3,24","12,25,26","12,27,28","12,29,30","12,31","24,32","12,33,34","22,35,36"];
+    const arglists = /* 27 */ ["","18,0","16,1","18,2","13,3,4","7,5","13,6,7","18,8","18,9","18,10","13,9","18,11","13,12,13","12,14,15","12,16,17","18,18","11,19","19,20,21","13,22,23","13,3,24","13,25,26","13,27,28","13,29,30","13,31","26,32","13,33,34","23,35,36"];
     const args = /* 37 */ ["SIN.AdsLoader","pagead2.googlesyndication.com","adsBlocked","String.fromCharCode","/\\/\\*[0-9a-f]{40}\\*\\//","vast","jQuery","link_br","wpsite_clickable_data","u_global_data","ads_script","utarget_script","document.createElement","/загрузка/","amodule.data","[]","td_ad_background_click_link","undefined","parent.window.opener","/\\/special\\//","href",".ban_head","document.currentScript","admitad","/Function\\('return/","decodeURIComponent","delete window","script.onerror","eval","document.getElementsByTagName","html_brain_link","MarketGidJSON","fpm_adbDetect","String.prototype.indexOf","ShadowRoot","DOMContentLoaded","/linkUrl|loadBanner/"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

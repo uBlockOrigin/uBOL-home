@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 37 */ ["","18,0,1,2","23,3,4","22,5,6","7,7","18,8,9,2","18,10,11,2","11,12,13","11,14,15","11,16,15","3,17,18,19,20","23,21,4","7,22","11,23,24","11,25,24","15,26","17,27","11,28,29","11,30,31","17,32","17,33","7,34","18,35,11,2","11,36,29","24,37","18,38,39","13,40","11,41,29","17,42","11,43,29","22,44,45","22,46,45,47","22,48,49","14,50","11,51,29","14,52,53","23,54,55"];
+    const arglists = /* 37 */ ["","19,0,1,2","24,3,4","23,5,6","7,7","19,8,9,2","19,10,11,2","12,12,13","12,14,15","12,16,15","3,17,18,19,20","24,21,4","7,22","12,23,24","12,25,24","16,26","18,27","12,28,29","12,30,31","18,32","18,33","7,34","19,35,11,2","12,36,29","26,37","19,38,39","14,40","12,41,29","18,42","12,43,29","23,44,45","23,46,45,47","23,48,49","15,50","12,51,29","15,52,53","24,54,55"];
     const args = /* 56 */ ["jsaction","#islsp c-wiz a[href^=\"http\"][data-ved][target]","stay","document.head.appendChild","inlineScript","click","externalLink","is_vpn","data-cturl",".searchresults a","data-safe-proxy-url","a","BB.disableRefLinks","true","Object.prototype.canShowMoreAds","noopFunc","Object.prototype.hasAdv","meta.country","","propsToMatch","/api/anime","Object.prototype.getBaseFingerprint","Blocks","Object.prototype.hasPreroll","null","Object.prototype.needShowAlicePopup","/generate_204","Object.prototype.AdvManager","Object.prototype.isNonEmptyString","undefined","history.replaceState","trueFunc","Object.prototype.renderTrackingUrl","Object.prototype.setBlockId","direct rtb seatbid data.*.attributes.blockId","data-link-id","Object.prototype.DirectLine","__pcodeAllActiveTestIds","data-counter","#search-result > .serp-item a","yabs.yandex.ru/count/","Object.prototype.initPcode","AdFox_getCodeScript","Object.prototype.Rtb","/beforeunload|pagehide/","0x","DOMContentLoaded","document","beforeunload","defaultPrevented||this.setCookies","/BLOCKERS|NOT_BLOCKED/","Object.prototype.AdblockCookieMatchingType","removeAttr","setTimeout","document.referrer","https://4pda.to/"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 22 */ ["","15,0","17,1","33","14,2,3","24,4","14,5","1,6,7,8","1,9,10,8","15,11","15,12","14,13","10","22,14,15","11,16,17","12,18,19","17,20","14,21","11,22,23","11,24,25","12,26,27","22,28,15"];
+    const arglists = /* 22 */ ["","16,0","18,1","34","15,2,3","26,4","15,5","1,6,7,8","1,9,10,8","16,11","16,12","15,13","11","23,14,15","12,16,17","13,18,19","18,20","15,21","12,22,23","12,24,25","13,26,27","23,28,15"];
     const args = /* 29 */ ["adsbygoogle","isMobileasokita","()","1500","upManager","offsetHeight","clearInterval(run)","5000","0.001","taboola timeout","*","doubleclick","googlesyndication","popup","","hblocked","showAds","true","document.createElement","admiral","mdp_deblocker","mdpDeBlocker","____ads_js_blocked","false","document.blocked_var","1","$","AdBlockUtil","load"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

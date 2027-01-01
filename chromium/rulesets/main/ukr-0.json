@@ -1473,5 +1473,7 @@
 {"action":{"type":"block"},"condition":{"urlFilter":"||ya.ru./adfox/"},"id":1472,"priority":10},
 {"action":{"type":"block"},"condition":{"urlFilter":"||kudyletyt.com/ads/app.json"},"id":1473,"priority":10},
 {"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/adfox/*/event?"},"id":1474,"priority":10},
-{"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/adfox/*/getcode/?"},"id":1475,"priority":10}
+{"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/adfox/*/getcode/?"},"id":1475,"priority":10},
+{"action":{"type":"block"},"condition":{"urlFilter":"||ya.ru./*/getcode/?p1="},"id":1476,"priority":10},
+{"action":{"type":"block"},"condition":{"resourceTypes":["xmlhttprequest"],"urlFilter":"/adfox/*/getcode?p1="},"id":1477,"priority":10}
 ]

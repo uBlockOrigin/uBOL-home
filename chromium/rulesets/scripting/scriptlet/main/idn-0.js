@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 36 */ ["","12,0,1","17,2","24,3","12,4","12,5,6","12,7","12,8,9","12,10,11,12","22","22,13,14","22,13,15","22,13,16","22,13,17","22,18","22,19,20","17,21","17,22","24,23","24,24","24,25","23,26,27","27","15,28","15,6","15,29","15,30","13,31","38","37,32","37,33","14,34","14,35,36","10","18,37,38,39","11,40,41"];
+    const arglists = /* 36 */ ["","13,0,1","18,2","26,3","13,4","13,5,6","13,7","13,8,9","13,10,11,12","23","23,13,14","23,13,15","23,13,16","23,13,17","23,18","23,19,20","18,21","18,22","26,23","26,24","26,25","24,26,27","29","16,28","16,6","16,29","16,30","14,31","39","38,32","38,33","15,34","15,35,36","11","19,37,38,39","12,40,41"];
     const args = /* 42 */ ["Math.random","arv_24","SGPB_POPUP_PARAMS","MutationObserver","checkAdsStatus","document.querySelector","adsbygoogle","chp_ads_blocker_detector","document.addEventListener","window.open","getComputedStyle","","cpm","click","linkOpened","player.seeking","popMagic","tampilkanUrl","contextmenu","load","/adblock/i","LieDetector","ujiPopups","HTMLAnchorElement.prototype.target","ai_front","document.body.innerHTML","document.createElement","/runBreak|runAd/","ads.google.com","clarity.ms","trafficbass.com","googlesyndication","/chp_?ad/","ads","console","location.href","3000","target",".pagination a","end stay","bait_b3j4hu231","true"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;

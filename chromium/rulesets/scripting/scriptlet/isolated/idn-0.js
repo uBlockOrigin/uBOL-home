@@ -110,7 +110,8 @@ if ( $hasRegexes$ ) {
             if ( target.includes(needle) === false ) { continue; }
             if ( rehn === undefined ) { rehn = new RegExp(hn); }
             if ( rehn.test(target) === false ) { continue; }
-            if ( pn && path ) {
+            if ( pn ) {
+                if ( path === undefined ) { continue; }
                 if ( repn === undefined ) { repn = new RegExp(pn); }
                 if ( repn.test(path) === false ) { continue; }
             }
@@ -123,7 +124,7 @@ if ( $hasRegexes$ ) {
 
 // Execute scriptlets
 if ( todo.size && todo.has(0) === false ) {
-    const arglists = /* 16 */ ["","13,0,1,2","13,3","13,4","13,5,1,2","13,6","6","1,7,8","1,7,9","1,7,10","1,7,11","1,7,12","1,7,13","1,7,14,15,16","1,7,17","15,18,19"];
+    const arglists = /* 16 */ ["","13,0,1,2","13,3","13,4","13,5,1,2","13,6","7","1,7,8","1,7,9","1,7,10","1,7,11","1,7,12","1,7,13","1,7,14,15,16","1,7,17","15,18,19"];
     const args = /* 20 */ ["ad","div","stay","content-wrap","content-wrap|wrap-all","kamucurang|kamucurang-fader","t480","script","/decodeURIComponent\\(escape|fairAdblock/","__PEX__","adblock","hargamenu","modalAdsPopup","popupUrl","replaceState","condition","shope.ee","showModal","showAds","-32767"];
     const { functionRefs } = scriptletGlobals;
     for ( const ref of todo ) {
@@ -139,6 +140,6 @@ if ( todo.size && todo.has(0) === false ) {
 /******************************************************************************/
 
 // End of local scope
-})("e516b96a-17a5-4ef9-b9c7-cd2348fcbdaf");
+})("9e1abcc2-cafc-42f5-be3a-2cf1081a9702");
 
 void 0;
